@@ -1,0 +1,389 @@
+<?xml version='1.0' encoding="windows-1251"?>
+
+<xml>
+  <specific_character id="monolith_profile_1" team_default = "1">
+    <name>monolith_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_1</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_02\monolith\</snd_config>
+    <rank>600</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_2</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_ak74 = 1 \n
+      ammo_5.45x39_ap = 2 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  
+  <specific_character id="monolith_profile_2" team_default = "1">
+    <name>monolith_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_2</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_01\monolith\</snd_config>
+    <rank>600</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_1</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+	  wpn_sig550 \n
+      ammo_5.56x45_ap = 2 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  
+  <specific_character id="monolith_profile_3" team_default = "1">
+    <name>monolith_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_3</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_02\monolith\</snd_config>
+    <rank>600</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_2</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+	  wpn_abakan \n
+	  ammo_5.45x39_ap = 2 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  
+  <specific_character id="monolith_profile_4" team_default = "1">
+    <name>monolith_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_4</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_01\monolith\</snd_config>
+    <rank>600</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_3</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_wincheaster1300 \n
+	  ammo_12x70_buck  = 2 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  
+  <specific_character id="monolith_profile_komandir_1" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_1</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_val = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_1 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_2" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_2</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_groza = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_2 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_3" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_3</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_l85 = 1 \n
+      ammo_5.56x45_ap = 2 \n
+	  quest_3 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_4" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_4</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_val = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_4 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_5" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_5</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_groza = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_5 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_6" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_6</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_l85 = 1 \n
+      ammo_5.56x45_ap = 2 \n
+	  quest_6 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_7" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_7</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_val = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_7 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_8" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_8</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_val = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_8 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_9" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_9</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_l85 = 1 \n
+      ammo_5.56x45_ap = 2 \n
+	  quest_9 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_10" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_10</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_groza = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_10 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_11" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_11</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_pkm = 1 \n
+      ammo_pkm_100 = 2 \n
+	  quest_11 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  <specific_character id="monolith_profile_komandir_12" team_default = "1">
+    <name>monolith_komandir_name</name>
+    <icon>ui_npc_u_monolith_2</icon>
+    <map_icon x="1" y="0"></map_icon>
+    <bio></bio>
+    <class>monolith_profile_komandir_12</class>
+    <community>monolith</community> 
+    <snd_config>characters_voice\human_03\monolith\</snd_config>
+    <rank>800</rank>
+    <reputation>0</reputation>
+    <visual>actors\stalker_monolith\stalker_monolith_4</visual>
+    <supplies>
+      [spawn]\n
+      device_torch \n
+      wpn_groza = 1 \n
+      ammo_9x39_ap = 2 \n
+	  quest_12 \n
+#include "gameplay\character_items.xml"
+#include "gameplay\character_food.xml"
+#include "gameplay\character_drugs.xml"
+    </supplies>
+#include "gameplay\character_criticals_1.xml"
+  </specific_character>
+  
+  
+</xml>

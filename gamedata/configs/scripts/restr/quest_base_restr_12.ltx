@@ -1,0 +1,13 @@
+[logic]
+active = sr_idle@1
+
+[sr_idle@1]
+on_actor_inside = sr_idle@2 %=save_game_pri_quest_12%
+
+[sr_idle@2]
+on_timer = 2000 | sr_idle@3 %=play_sound(pri_quest_12)%
+
+[sr_idle@3]
+on_info = {+quest_12_done} sr_idle@4 %=save_game_posle_quest_2%
+
+[sr_idle@4]

@@ -1,0 +1,204 @@
+#include "tm_sim.ltx"
+#include "tm_upgrades.ltx"
+
+; Типы заданий: eliminate_smart, capture_smart, defend_smart, take_reward, storyline
+; Выдача заданий: =give_inited_task(тип_задания:ид_задания:группировка)
+
+[list]:list_tm_sim, list_tm_upgrades
+quest_1
+quest_2
+quest_3
+quest_4
+quest_5
+quest_6
+quest_7
+quest_8
+quest_9
+quest_10
+quest_11
+quest_12
+quest_13
+
+;Забрать ключ-шифрования 1
+[quest_1]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 12
+name = quest_1_name
+text = quest_1_text
+condlist_0 = {=actor_has_item(quest_1)} complete
+on_complete = %+quest_1_done%
+target_story_ids = 1
+auto_name = false
+
+;Забрать ключ-шифрования 2
+[quest_2]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 11
+name = quest_2_name
+text = quest_2_text
+condlist_0 = {=actor_has_item(quest_2)} complete
+on_complete = %+quest_2_done%
+target_story_ids = 2
+auto_name = false
+
+;Забрать ключ-шифрования 3
+[quest_3]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 10
+name = quest_3_name
+text = quest_3_text
+condlist_0 = {=actor_has_item(quest_3)} complete
+on_complete = %+quest_3_done%
+target_story_ids = 3
+auto_name = false
+
+;Забрать ключ-шифрования 4
+[quest_4]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 9
+name = quest_4_name
+text = quest_4_text
+condlist_0 = {=actor_has_item(quest_4)} complete
+on_complete = %+quest_4_done%
+target_story_ids = 4
+auto_name = false
+
+;Забрать ключ-шифрования 5
+[quest_5]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 8
+name = quest_5_name
+text = quest_5_text
+condlist_0 = {=actor_has_item(quest_5)} complete
+on_complete = %+quest_5_done%
+target_story_ids = 5
+auto_name = false
+
+;Забрать ключ-шифрования 6
+[quest_6]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 7
+name = quest_6_name
+text = quest_6_text
+condlist_0 = {=actor_has_item(quest_6)} complete
+on_complete = %+quest_6_done%
+target_story_ids = 6
+auto_name = false
+
+;Забрать ключ-шифрования 7
+[quest_7]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 6
+name = quest_7_name
+text = quest_7_text
+condlist_0 = {=actor_has_item(quest_7)} complete
+on_complete = %+quest_7_done%
+target_story_ids = 7
+auto_name = false
+
+;Забрать ключ-шифрования 8
+[quest_8]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 5
+name = quest_8_name
+text = quest_8_text
+condlist_0 = {=actor_has_item(quest_8)} complete
+on_complete = %+quest_8_done%
+target_story_ids = 8
+auto_name = false
+
+;Забрать ключ-шифрования 9
+[quest_9]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 4
+name = quest_9_name
+text = quest_9_text
+condlist_0 = {=actor_has_item(quest_9)} complete
+on_complete = %+quest_9_done%
+target_story_ids = 9
+auto_name = false
+
+;Забрать ключ-шифрования 10
+[quest_10]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 3
+name = quest_10_name
+text = quest_10_text
+condlist_0 = {=actor_has_item(quest_10)} complete
+on_complete = %+quest_10_done%
+target_story_ids = 10
+auto_name = false
+
+;Забрать ключ-пароль
+[quest_11]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 2
+name = quest_11_name
+text = quest_11_text
+condlist_0 = {=actor_has_item(quest_11)} complete
+on_complete = %+quest_11_done%
+target_story_ids = 11
+auto_name = false
+
+;Забрать передатчик
+[quest_12]
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_12_name
+text = quest_12_text
+condlist_0 = {=actor_has_item(quest_12)} complete
+on_complete = %+quest_12_done%
+target_story_ids = 12
+auto_name = false
+
+;Забраться по выше для передачи сигнала
+[quest_13]
+type = storyline
+task_type = storyline
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_13_name
+text = quest_13_text
+condlist_0 = {+quest_13_done} complete
+target_story_ids = 13
+auto_name = false
+
+
+

@@ -1,0 +1,288 @@
+* Detected CPU: GenuineIntel P3 family, F6/M14/S9, 1608.00 mhz, 14-clk 'rdtsc'
+* CPU Features: RDTSC, MMX, SSE, SSE2
+
+Initializing File System...
+using fs-ltx fsgame.ltx
+FS: 25363 files cached 0 archives, 3948Kb memory used.
+Init FileSystem 0.840621 sec
+'xrCore' build 3795, Jun 25 2009
+
+Initializing Engine...
+Starting INPUT device...
+Loading DLL: xrRender_R2.dll
+Loading DLL: xrRender_R3.dll
+refCount:m_pAdapter 1
+command line 
+Executing config-script "user.ltx"...
+[appdata\user.ltx] successfully loaded.
+Loading DLL: xrRender_R1.dll
+Loading DLL: xrGame.dll
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+* [win32]: free[4067784 K], reserved[45112 K], committed[81344 K]
+* [ D3D ]: textures[0 K]
+* [x-ray]: crt heap[7433 K], process heap[2345 K], game lua[0 K], render[0 K]
+* [x-ray]: economy: strings[2439 K], smem[0 K]
+SOUND: OpenAL: enumerate devices...
+SOUND: OpenAL: EnumerationExtension Present
+devices Generic Hardware
+SOUND: OpenAL: system  default SndDevice name is Generic Hardware
+SOUND: OpenAL: default SndDevice name set to Generic Software
+SOUND: OpenAL: All available devices:
+1. Generic Software, Spec Version 1.1 (default) eax[0] efx[no] xram[no]
+2. Generic Software, Spec Version 1.1 (default) eax[0] efx[no] xram[no]
+Executing config-script "user.ltx"...
+Executing config-script "g:\s.t.a.l.k.e.r\last raid\gamedata\configs\rspec_default.ltx"...
+[g:\s.t.a.l.k.e.r\last raid\gamedata\configs\rspec_default.ltx] successfully loaded.
+[appdata\user.ltx] successfully loaded.
+SOUND: Selected device is Generic Software
+* sound: EAX 2.0 extension: absent
+* sound: EAX 2.0 deferred: absent
+* sound : cache: 65537 kb, 4856 lines, 13820 bpl
+Starting RENDER device...
+* GPU [vendor:8086]-[device:591E]: Intel(R) HD Graphics 615
+* GPU driver: 27.20.100.9079
+* CREATE: DeviceREF: 1
+* Vertex Processor: PURE HARDWARE
+*     Texture memory: 4084 M
+*          DDI-level: 9.0
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: recognized, 32
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+* DVB created: 1536K
+* DIB created: 512K
+! Version conflict in shader 'def_shaders\def_vertex'
+! Version conflict in shader 'def_shaders\def_vertex_hm'
+! Version conflict in shader 'def_shaders\def_vertex_pn'
+! Version conflict in shader 'def_shaders\def_vertex_pn_hm'
+! Version conflict in shader 'default'
+! Version conflict in shader 'default_hm'
+! Version conflict in shader 'default_pn'
+! Version conflict in shader 'default_pn_hm'
+! Version conflict in shader 'effects\lightplanes'
+! Version conflict in shader 'models\lightplanes'
+! Version conflict in shader 'models\model'
+! Version conflict in shader 'models\model_aref'
+! Version conflict in shader 'models\model_fur'
+! Version conflict in shader 'models\model_hm'
+! Version conflict in shader 'models\model_pn'
+! Version conflict in shader 'models\model_pn_hm'
+! Version conflict in shader 'models\pautina'
+! Version conflict in shader 'models\selflight'
+! Version conflict in shader 'models\selflight_det'
+! Version conflict in shader 'models\selflightl'
+! Version conflict in shader 'models\transparent'
+! Version conflict in shader 'models\xanomaly'
+! Version conflict in shader 'models\xdistort'
+! Version conflict in shader 'models\xdistortcolor'
+! Version conflict in shader 'models\xdistortcolorl'
+! Version conflict in shader 'models\xdistortinv'
+! Version conflict in shader 'models\xmonolith'
+! Version conflict in shader 'models\xwindows'
+! Version conflict in shader 'selflight'
+* distortion: used, dev(30),need(14)
+* SSample: 1366x768
+* SSample: enabled
+- r__tf_aniso 4
+- r1_tf_mipbias 0.
+Starting engine...
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+Loading DLL: xrGameSpy.dll
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 4
+- r1_tf_mipbias 0.
+* SSample: 1366x768
+* SSample: enabled
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: recognized, 32
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [74 ms]
+* MEMORY USAGE: 108282 K
+* End of synchronization A[1] R[1]
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 4
+- r1_tf_mipbias 0.
+* SSample: 1366x768
+* SSample: enabled
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: recognized, 32
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [77 ms]
+bin\xrengine.exe 
+* phase time: 0 ms
+* phase cmem: 119741 K
+Кэширование объектов...
+Loading objects...
+Loading models...
+* [prefetch] time:    2477 ms
+* [prefetch] memory:  1Kb
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+* phase time: 2496 ms
+* phase cmem: 110492 K
+Сервер: Старт...
+* phase time: 247 ms
+* phase cmem: 98113 K
+Сервер: Загрузка симуляции жизни...
+* phase time: 2 ms
+* phase cmem: 98113 K
+Создание новой игры...
+* Creating new game...
+* Loading spawn registry...
+* 151 spawn points are successfully loaded
+* New game is successfully created!
+* phase time: 936 ms
+* phase cmem: 113173 K
+Сервер: Соединение...
+* phase time: 37 ms
+* phase cmem: 113191 K
+Клиент: Соединение с localhost...
+* client : connection accepted - <>
+* phase time: 54 ms
+* phase cmem: 113227 K
+Открытие потока...
+* phase time: 22 ms
+* phase cmem: 113227 K
+Загрузка формы объектов...
+* phase time: 4005 ms
+* phase cmem: 222236 K
+Загрузка шейдеров...
+* phase time: 376 ms
+* phase cmem: 223534 K
+Загрузка геометрии...
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65481 verts, 2046 Kb
+* [Loading VB] 60173 verts, 1880 Kb
+* [Loading VB] 8277 verts, 258 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65519 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65531 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65512 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65515 verts, 2047 Kb
+* [Loading VB] 65481 verts, 2046 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65488 verts, 2046 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65512 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65432 verts, 2044 Kb
+* [Loading VB] 65497 verts, 2046 Kb
+* [Loading VB] 54872 verts, 1714 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65530 verts, 2047 Kb
+* [Loading VB] 11196 verts, 349 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 933246 indices, 1822 Kb
+* phase time: 2115 ms
+* phase cmem: 223640 K
+Загрузка базы пространств...
+* phase time: 147 ms
+* phase cmem: 228563 K
+Загрузка детальных объектов...
+* [DETAILS] VertexConsts(256), Batch(61)
+* [DETAILS] 42883 v(20), 23058 p
+* [DETAILS] Batch(61), VB(837K), IB(135K)
+* phase time: 97 ms
+* phase cmem: 228627 K
+Загрузка секторов и порталов...
+* Loading HOM: g:\s.t.a.l.k.e.r\last raid\gamedata\levels\pripyat\level.hom
+* phase time: 115 ms
+* phase cmem: 229317 K
+Загрузка ИИ объектов...
+* phase time: 2 ms
+* phase cmem: 229317 K
+Клиент: Создание...
+* phase time: 4 ms
+* phase cmem: 229317 K
+Загрузка текстур...
+* t-report - base: 681, 143063 K
+* t-report - lmap: 28, 28675 K
+! default LevelMap used for level[agroprom]
+! default LevelMap used for level[darkscape]
+! default LevelMap used for level[darkvalley]
+! default LevelMap used for level[escape]
+! default LevelMap used for level[garbage]
+! default LevelMap used for level[marsh]
+! default LevelMap used for level[military]
+! default LevelMap used for level[red_forest]
+! default LevelMap used for level[stancia_2]
+! default LevelMap used for level[yantar]
+* phase time: 8297 ms
+* phase cmem: 235286 K
+Клиент: Синхронизация...
+* phase time: 55 ms
+* phase cmem: 235286 K
+* [win32]: free[3161492 K], reserved[141188 K], committed[891560 K]
+* [ D3D ]: textures[196089 K]
+* [x-ray]: crt heap[235286 K], process heap[329402 K], game lua[6146 K], render[224 K]
+* [x-ray]: economy: strings[9312 K], smem[1500 K]
+* MEMORY USAGE: 271454 K
+* End of synchronization A[1] R[1]
+* Saving spawns...
+* Saving objects...
+* 1318 objects are successfully saved
+* Game vxladix_autosave.sav is successfully saved to file 'appdata\savedgames\vxladix_autosave.sav'
+- Disconnect
+- Destroying level
+DestroySingleton::RefCounter: 0
+DestroySingleton::RefCounter: 0
+DestroySingleton::RefCounter: 0
+Input:  1
+Config-file [appdata\user.ltx] saved successfully
+Destroying Direct3D...
+* RM_Dump: textures  : 0
+* RM_Dump: rtargets  : 0
+* RM_Dump: vs        : 0
+* RM_Dump: ps        : 0
+* RM_Dump: dcl       : 0
+* RM_Dump: states    : 0
+* RM_Dump: tex_list  : 0
+* RM_Dump: matrices  : 0
+* RM_Dump: lst_constants: 0
+* RM_Dump: v_passes  : 0
+* RM_Dump: v_elements: 0
+* RM_Dump: v_shaders : 0
+refCount:pBaseZB 1
+refCount:pBaseRT 1
+DeviceREF: 1

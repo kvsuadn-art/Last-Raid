@@ -1,0 +1,72 @@
+
+  <intro_logo>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_actor</texture>
+      </auto_static>
+    </global_wnd>
+    
+    <item type="image">
+        <length_sec>1</length_sec>
+      <pause_state>off</pause_state>
+      <main_wnd>
+        <auto_static start_time="0" length_sec="5"  x="0" y="0" width="1230" height="768" light_anim="intro_1" light_anim_cyclic="0" la_alpha="1" la_texture="1" stretch="1">
+          <window_name>w1</window_name>
+          <texture>intro\intro_actor</texture>
+        </auto_static>
+      </main_wnd>
+    </item>
+	  
+  </intro_logo>
+  
+<intro_game>
+    <play_each_item>1</play_each_item>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <_auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <window_name>back</window_name>       
+        <texture>intro\intro_actor</texture>       
+      </_auto_static>
+    </global_wnd>   
+    <item type="image">
+        <length_sec>2</length_sec>
+      <pause_state>off</pause_state>
+      <main_wnd>
+        <auto_static start_time="0" length_sec="5"  x="0" y="0" width="1230" height="768" light_anim="intro_1" light_anim_cyclic="0" la_alpha="1" la_texture="1" stretch="1">
+          <window_name>w1</window_name>
+          <texture>intro\intro_back</texture>
+        </auto_static>
+      </main_wnd>
+    </item>
+</intro_game>
+
+  <outro>
+    <play_each_item>1</play_each_item>
+      <global_wnd x="0" y="0" width="1024" height="768">        
+      </global_wnd>
+      <item type="image">
+        <length_sec>2</length_sec>
+          <pause_state>off</pause_state>
+        <main_wnd>
+        <auto_static start_time="0" length_sec="3"  x="0" y="0" width="1230" height="768" light_anim="outro_la" light_anim_cyclic="0" la_alpha="1" la_texture="1" stretch="1">
+          <window_name>w1</window_name>
+          <texture>intro\intro_back</texture>
+        </auto_static>
+      </main_wnd>
+      </item>
+	  
+      <item type="video">
+        <sound>actor_talk\outro</sound>
+        <pause_state>on</pause_state>
+        <can_be_stopped>off</can_be_stopped>
+        <function_on_start>xr_effects.game_disconnect</function_on_start>
+        <function_on_stop>xr_effects.after_credits</function_on_stop>
+        <video_wnd x="0" y="0" width="1024" height="768" stretch="1">
+          <texture x="0" y="0" width="1024" height="768">intro\outro</texture>
+        </video_wnd>
+        <background x="0" y="0" width="1024" height="768" stretch="1">
+                <texture>intro\intro_back</texture>
+         </background>
+      </item>
+	  
+    </outro>
+

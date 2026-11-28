@@ -1,0 +1,338 @@
+* Detected CPU: AuthenticAMD , F15/M8/S1, 2099.00 mhz, 21-clk 'rdtsc'
+* CPU Features: RDTSC, MMX, SSE, SSE2
+
+Initializing File System...
+using fs-ltx fsgame.ltx
+FS: 25391 files cached 0 archives, 3948Kb memory used.
+Init FileSystem 0.640064 sec
+'xrCore' build 3795, Jun 25 2009
+
+Initializing Engine...
+Starting INPUT device...
+Loading DLL: xrRender_R2.dll
+Loading DLL: xrRender_R3.dll
+refCount:m_pAdapter 1
+command line 
+Executing config-script "user.ltx"...
+[appdata\user.ltx] successfully loaded.
+Loading DLL: xrRender_R2.dll
+Loading DLL: xrGame.dll
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+* [win32]: free[4055728 K], reserved[45448 K], committed[93064 K]
+* [ D3D ]: textures[0 K]
+* [x-ray]: crt heap[7434 K], process heap[2898 K], game lua[0 K], render[0 K]
+* [x-ray]: economy: strings[2439 K], smem[0 K]
+SOUND: OpenAL: enumerate devices...
+SOUND: OpenAL: EnumerationExtension Present
+devices Generic Hardware
+SOUND: OpenAL: system  default SndDevice name is Generic Hardware
+SOUND: OpenAL: default SndDevice name set to Generic Software
+SOUND: OpenAL: All available devices:
+1. Generic Software, Spec Version 1.1 (default) eax[0] efx[no] xram[no]
+2. Generic Software, Spec Version 1.1 (default) eax[0] efx[no] xram[no]
+Executing config-script "user.ltx"...
+Executing config-script "d:\s.t.a.l.k.e.r\last raid\gamedata\configs\rspec_extreme.ltx"...
+[d:\s.t.a.l.k.e.r\last raid\gamedata\configs\rspec_extreme.ltx] successfully loaded.
+[appdata\user.ltx] successfully loaded.
+SOUND: Selected device is Generic Software
+* sound: EAX 2.0 extension: absent
+* sound: EAX 2.0 deferred: absent
+* sound : cache: 65537 kb, 4856 lines, 13820 bpl
+Starting RENDER device...
+* GPU [vendor:1002]-[device:15D8]: AMD Radeon(TM) Vega 6 Graphics
+* GPU driver: 31.0.21018.9001
+* CREATE: DeviceREF: 1
+* Vertex Processor: PURE HARDWARE
+*     Texture memory: 4084 M
+*          DDI-level: 9.0
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+* DVB created: 1536K
+* DIB created: 512K
+! Version conflict in shader 'def_shaders\def_vertex'
+! Version conflict in shader 'def_shaders\def_vertex_hm'
+! Version conflict in shader 'def_shaders\def_vertex_pn'
+! Version conflict in shader 'def_shaders\def_vertex_pn_hm'
+! Version conflict in shader 'default'
+! Version conflict in shader 'default_hm'
+! Version conflict in shader 'default_pn'
+! Version conflict in shader 'default_pn_hm'
+! Version conflict in shader 'effects\lightplanes'
+! Renderer doesn't support blender 'effects\shadow_world'
+! Version conflict in shader 'models\lightplanes'
+! Version conflict in shader 'models\model'
+! Version conflict in shader 'models\model_aref'
+! Version conflict in shader 'models\model_fur'
+! Version conflict in shader 'models\model_hm'
+! Version conflict in shader 'models\model_pn'
+! Version conflict in shader 'models\model_pn_hm'
+! Version conflict in shader 'models\pautina'
+! Version conflict in shader 'models\selflight'
+! Version conflict in shader 'models\selflight_det'
+! Version conflict in shader 'models\selflightl'
+! Version conflict in shader 'models\transparent'
+! Version conflict in shader 'models\xanomaly'
+! Version conflict in shader 'models\xdistort'
+! Version conflict in shader 'models\xdistortcolor'
+! Version conflict in shader 'models\xdistortcolorl'
+! Version conflict in shader 'models\xdistortinv'
+! Version conflict in shader 'models\xmonolith'
+! Version conflict in shader 'models\xwindows'
+! Version conflict in shader 'selflight'
+* NULLRT supported
+* ...and used
+* HWDST/PCF supported and used
+- r__tf_aniso 16
+- r2_tf_mipbias 0.
+Starting engine...
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+Loading DLL: xrGameSpy.dll
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 16
+- r2_tf_mipbias 0.
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [520 ms]
+* MEMORY USAGE: 108417 K
+* End of synchronization A[1] R[1]
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 16
+- r2_tf_mipbias 0.
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [366 ms]
+bin\xrengine.exe 
+* phase time: 0 ms
+* phase cmem: 119876 K
+Кэширование объектов...
+Loading objects...
+Loading models...
+* [prefetch] time:    386 ms
+* [prefetch] memory:  0Kb
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+* phase time: 406 ms
+* phase cmem: 110626 K
+Сервер: Старт...
+* phase time: 80 ms
+* phase cmem: 98246 K
+Сервер: Загрузка симуляции жизни...
+* phase time: 1 ms
+* phase cmem: 98247 K
+Создание новой игры...
+* Creating new game...
+* Loading spawn registry...
+* 151 spawn points are successfully loaded
+* New game is successfully created!
+* phase time: 365 ms
+* phase cmem: 113291 K
+Сервер: Соединение...
+* phase time: 39 ms
+* phase cmem: 113309 K
+Клиент: Соединение с localhost...
+* client : connection accepted - <>
+* phase time: 52 ms
+* phase cmem: 113345 K
+Открытие потока...
+* phase time: 15 ms
+* phase cmem: 113345 K
+Загрузка формы объектов...
+* phase time: 3733 ms
+* phase cmem: 222354 K
+Загрузка шейдеров...
+* phase time: 250 ms
+* phase cmem: 223549 K
+Загрузка геометрии...
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65481 verts, 2046 Kb
+* [Loading VB] 60173 verts, 1880 Kb
+* [Loading VB] 8277 verts, 258 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65519 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65531 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65512 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65515 verts, 2047 Kb
+* [Loading VB] 65481 verts, 2046 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65488 verts, 2046 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65512 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65432 verts, 2044 Kb
+* [Loading VB] 65497 verts, 2046 Kb
+* [Loading VB] 54872 verts, 1714 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65530 verts, 2047 Kb
+* [Loading VB] 11196 verts, 349 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 933246 indices, 1822 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65534 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65534 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65534 verts, 767 Kb
+* [Loading VB] 65533 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65534 verts, 767 Kb
+* [Loading VB] 65533 verts, 767 Kb
+* [Loading VB] 65533 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65533 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65534 verts, 767 Kb
+* [Loading VB] 65533 verts, 767 Kb
+* [Loading VB] 65533 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 65535 verts, 767 Kb
+* [Loading VB] 55794 verts, 653 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 262230 indices, 512 Kb
+* phase time: 542 ms
+* phase cmem: 223666 K
+Загрузка базы пространств...
+* phase time: 86 ms
+* phase cmem: 229696 K
+Загрузка детальных объектов...
+* [DETAILS] VertexConsts(256), Batch(61)
+* [DETAILS] 42883 v(20), 23058 p
+* [DETAILS] Batch(61), VB(837K), IB(135K)
+* phase time: 35 ms
+* phase cmem: 229776 K
+Загрузка секторов и порталов...
+* Loading HOM: d:\s.t.a.l.k.e.r\last raid\gamedata\levels\pripyat\level.hom
+* phase time: 71 ms
+* phase cmem: 230888 K
+Загрузка ИИ объектов...
+* phase time: 4 ms
+* phase cmem: 230888 K
+Клиент: Создание...
+* phase time: 32 ms
+* phase cmem: 230888 K
+Загрузка текстур...
+! auto-generated bump map: briks\briks_br5_bump
+! auto-generated bump map: briks\briks_br5_bump#
+! Can't find texture 'detail\detail_grnd_sand'
+! auto-generated bump map: detail\detail_grnd_sand_bump
+! auto-generated bump map: mtl\mtl_girder_reil_bump
+! auto-generated bump map: mtl\mtl_girder_reil_bump#
+* t-report - base: 1042, 467840 K
+* t-report - lmap: 17, 17410 K
+! default LevelMap used for level[agroprom]
+! default LevelMap used for level[darkscape]
+! default LevelMap used for level[darkvalley]
+! default LevelMap used for level[escape]
+! default LevelMap used for level[garbage]
+! default LevelMap used for level[marsh]
+! default LevelMap used for level[military]
+! default LevelMap used for level[red_forest]
+! default LevelMap used for level[stancia_2]
+! default LevelMap used for level[yantar]
+* phase time: 2903 ms
+* phase cmem: 236871 K
+Клиент: Синхронизация...
+* phase time: 10 ms
+* phase cmem: 236871 K
+* [win32]: free[2810268 K], reserved[217740 K], committed[1166232 K]
+* [ D3D ]: textures[509601 K]
+* [x-ray]: crt heap[236871 K], process heap[685016 K], game lua[6183 K], render[124 K]
+* [x-ray]: economy: strings[9312 K], smem[1500 K]
+* MEMORY USAGE: 274974 K
+* End of synchronization A[1] R[1]
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 16
+- r2_tf_mipbias 0.
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [0 ms]
+* MEMORY USAGE: 300137 K
+* End of synchronization A[1] R[1]
+- Disconnect
+- Destroying level
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 16
+- r2_tf_mipbias 0.
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [302 ms]
+DestroySingleton::RefCounter: 0
+DestroySingleton::RefCounter: 0
+DestroySingleton::RefCounter: 0
+Input:  1
+Config-file [appdata\user.ltx] saved successfully
+Destroying Direct3D...
+* RM_Dump: textures  : 0
+* RM_Dump: rtargets  : 0
+* RM_Dump: vs        : 0
+* RM_Dump: ps        : 0
+* RM_Dump: dcl       : 0
+* RM_Dump: states    : 0
+* RM_Dump: tex_list  : 0
+* RM_Dump: matrices  : 0
+* RM_Dump: lst_constants: 0
+* RM_Dump: v_passes  : 0
+* RM_Dump: v_elements: 0
+* RM_Dump: v_shaders : 0
+refCount:pBaseZB 1
+refCount:pBaseRT 1
+DeviceREF: 1

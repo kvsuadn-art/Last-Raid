@@ -1,0 +1,350 @@
+* Detected CPU: AuthenticAMD , F15/M8/S1, 2098.00 mhz, 21-clk 'rdtsc'
+* CPU Features: RDTSC, MMX, SSE, SSE2
+
+Initializing File System...
+using fs-ltx fsgame.ltx
+FS: 25381 files cached 0 archives, 3948Kb memory used.
+Init FileSystem 0.766942 sec
+'xrCore' build 3795, Jun 25 2009
+
+Initializing Engine...
+Starting INPUT device...
+Loading DLL: xrRender_R2.dll
+Loading DLL: xrRender_R3.dll
+refCount:m_pAdapter 1
+command line 
+Executing config-script "user.ltx"...
+[appdata\user.ltx] successfully loaded.
+Loading DLL: xrRender_R1.dll
+Loading DLL: xrGame.dll
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+* [win32]: free[4057708 K], reserved[54168 K], committed[82364 K]
+* [ D3D ]: textures[0 K]
+* [x-ray]: crt heap[7433 K], process heap[2386 K], game lua[0 K], render[0 K]
+* [x-ray]: economy: strings[2439 K], smem[0 K]
+SOUND: OpenAL: enumerate devices...
+SOUND: OpenAL: EnumerationExtension Present
+devices Generic Hardware
+SOUND: OpenAL: system  default SndDevice name is Generic Hardware
+SOUND: OpenAL: default SndDevice name set to Generic Software
+SOUND: OpenAL: All available devices:
+1. Generic Software, Spec Version 1.1 (default) eax[0] efx[no] xram[no]
+2. Generic Software, Spec Version 1.1 (default) eax[0] efx[no] xram[no]
+Executing config-script "user.ltx"...
+Executing config-script "d:\s.t.a.l.k.e.r\last raid\gamedata\configs\rspec_default.ltx"...
+[d:\s.t.a.l.k.e.r\last raid\gamedata\configs\rspec_default.ltx] successfully loaded.
+[appdata\user.ltx] successfully loaded.
+SOUND: Selected device is Generic Software
+* sound: EAX 2.0 extension: absent
+* sound: EAX 2.0 deferred: absent
+* sound : cache: 65537 kb, 4856 lines, 13820 bpl
+Starting RENDER device...
+* GPU [vendor:1002]-[device:15D8]: AMD Radeon(TM) Vega 6 Graphics
+* GPU driver: 31.0.21018.9001
+* CREATE: DeviceREF: 1
+* Vertex Processor: PURE HARDWARE
+*     Texture memory: 4084 M
+*          DDI-level: 9.0
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+* DVB created: 1536K
+* DIB created: 512K
+! Version conflict in shader 'def_shaders\def_vertex'
+! Version conflict in shader 'def_shaders\def_vertex_hm'
+! Version conflict in shader 'def_shaders\def_vertex_pn'
+! Version conflict in shader 'def_shaders\def_vertex_pn_hm'
+! Version conflict in shader 'default'
+! Version conflict in shader 'default_hm'
+! Version conflict in shader 'default_pn'
+! Version conflict in shader 'default_pn_hm'
+! Version conflict in shader 'effects\lightplanes'
+! Version conflict in shader 'models\lightplanes'
+! Version conflict in shader 'models\model'
+! Version conflict in shader 'models\model_aref'
+! Version conflict in shader 'models\model_fur'
+! Version conflict in shader 'models\model_hm'
+! Version conflict in shader 'models\model_pn'
+! Version conflict in shader 'models\model_pn_hm'
+! Version conflict in shader 'models\pautina'
+! Version conflict in shader 'models\selflight'
+! Version conflict in shader 'models\selflight_det'
+! Version conflict in shader 'models\selflightl'
+! Version conflict in shader 'models\transparent'
+! Version conflict in shader 'models\xanomaly'
+! Version conflict in shader 'models\xdistort'
+! Version conflict in shader 'models\xdistortcolor'
+! Version conflict in shader 'models\xdistortcolorl'
+! Version conflict in shader 'models\xdistortinv'
+! Version conflict in shader 'models\xmonolith'
+! Version conflict in shader 'models\xwindows'
+! Version conflict in shader 'selflight'
+* distortion: used, dev(30),need(14)
+* SSample: 1366x768
+* SSample: enabled
+- r__tf_aniso 4
+- r1_tf_mipbias 0.
+Starting engine...
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+Loading DLL: xrGameSpy.dll
+* DVB created: 1536K
+* DIB created: 512K
+- r__tf_aniso 4
+- r1_tf_mipbias 0.
+* SSample: 1366x768
+* SSample: enabled
+* GPU shading: vs(fffe0300/3.0/30), ps(ffff0300/3.0/30)
+* GPU vertex cache: unrecognized, 16
+* NVAPI is missing.
+* Starting rendering as 2-GPU.
+*** RESET [81 ms]
+"d:\s.t.a.l.k.e.r\last raid\bin\xrengine.exe" 
+* phase time: 0 ms
+* phase cmem: 121514 K
+Кэширование объектов...
+Loading objects...
+Loading models...
+* [prefetch] time:    2917 ms
+* [prefetch] memory:  16Kb
+! Unable to find Software\GSC Game World\STALKER-STCS\ in registry
+! Player name registry key (InstallUserName) not found !
+* phase time: 2960 ms
+* phase cmem: 112447 K
+Сервер: Старт...
+* phase time: 310 ms
+* phase cmem: 99175 K
+Сервер: Загрузка симуляции жизни...
+* phase time: 2 ms
+* phase cmem: 99175 K
+Загрузка игры "user_quicksave.sav"...
+* Loading spawn registry...
+* 151 spawn points are successfully loaded
+* Loading objects...
+* 1297 objects are successfully loaded
+* Game user_quicksave is successfully loaded from file 'appdata\savedgames\user_quicksave.sav' (1.299s)
+* phase time: 1298 ms
+* phase cmem: 113983 K
+Сервер: Соединение...
+* phase time: 72 ms
+* phase cmem: 114001 K
+Клиент: Соединение с localhost...
+* client : connection accepted - <>
+* phase time: 65 ms
+* phase cmem: 114038 K
+Открытие потока...
+* phase time: 14 ms
+* phase cmem: 114038 K
+Загрузка формы объектов...
+* phase time: 3582 ms
+* phase cmem: 223030 K
+Загрузка шейдеров...
+* phase time: 1193 ms
+* phase cmem: 224312 K
+Загрузка геометрии...
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65481 verts, 2046 Kb
+* [Loading VB] 60173 verts, 1880 Kb
+* [Loading VB] 8277 verts, 258 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65519 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65531 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65512 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65515 verts, 2047 Kb
+* [Loading VB] 65481 verts, 2046 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65488 verts, 2046 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65512 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65535 verts, 2047 Kb
+* [Loading VB] 65432 verts, 2044 Kb
+* [Loading VB] 65497 verts, 2046 Kb
+* [Loading VB] 54872 verts, 1714 Kb
+* [Loading VB] 65534 verts, 2047 Kb
+* [Loading VB] 65533 verts, 2047 Kb
+* [Loading VB] 65530 verts, 2047 Kb
+* [Loading VB] 11196 verts, 349 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 1048575 indices, 2047 Kb
+* [Loading IB] 933246 indices, 1822 Kb
+* phase time: 146 ms
+* phase cmem: 224418 K
+Загрузка базы пространств...
+* phase time: 40 ms
+* phase cmem: 229390 K
+Загрузка детальных объектов...
+* [DETAILS] VertexConsts(256), Batch(61)
+* [DETAILS] 42883 v(20), 23058 p
+* [DETAILS] Batch(61), VB(837K), IB(135K)
+* phase time: 96 ms
+* phase cmem: 229454 K
+Загрузка секторов и порталов...
+* Loading HOM: d:\s.t.a.l.k.e.r\last raid\gamedata\levels\pripyat\level.hom
+* phase time: 87 ms
+* phase cmem: 230143 K
+Загрузка ИИ объектов...
+* phase time: 2 ms
+* phase cmem: 230143 K
+Клиент: Создание...
+* phase time: 8 ms
+* phase cmem: 230143 K
+Загрузка текстур...
+* t-report - base: 682, 147159 K
+* t-report - lmap: 28, 28675 K
+! default LevelMap used for level[agroprom]
+! default LevelMap used for level[darkscape]
+! default LevelMap used for level[darkvalley]
+! default LevelMap used for level[escape]
+! default LevelMap used for level[garbage]
+! default LevelMap used for level[marsh]
+! default LevelMap used for level[military]
+! default LevelMap used for level[red_forest]
+! default LevelMap used for level[stancia_2]
+! default LevelMap used for level[yantar]
+* phase time: 6001 ms
+* phase cmem: 237458 K
+Клиент: Синхронизация...
+* phase time: 70 ms
+* phase cmem: 237458 K
+* [win32]: free[3181404 K], reserved[199584 K], committed[813252 K]
+* [ D3D ]: textures[196089 K]
+* [x-ray]: crt heap[237458 K], process heap[329957 K], game lua[4495 K], render[223 K]
+* [x-ray]: economy: strings[9397 K], smem[1500 K]
+* MEMORY USAGE: 277723 K
+* End of synchronization A[1] R[1]
+* Saving spawns...
+* Saving objects...
+* 1299 objects are successfully saved
+* Game User_quicksave.sav is successfully saved to file 'appdata\savedgames\user_quicksave.sav'
+* phase time: 58 ms
+* phase cmem: 273178 K
+Сервер: Загрузка симуляции жизни...
+* phase time: 4 ms
+* phase cmem: 273179 K
+Загрузка игры "user_quicksave.sav"...
+* Loading spawn registry...
+* 151 spawn points are successfully loaded
+* Loading objects...
+* 1299 objects are successfully loaded
+* Game user_quicksave is successfully loaded from file 'appdata\savedgames\user_quicksave.sav' (0.377s)
+* phase time: 376 ms
+* phase cmem: 282098 K
+Сервер: Соединение...
+* phase time: 3 ms
+* phase cmem: 282098 K
+Клиент: Синхронизация...
+* phase time: 4 ms
+* phase cmem: 282098 K
+* [win32]: free[2974176 K], reserved[157664 K], committed[1062400 K]
+* [ D3D ]: textures[235922 K]
+* [x-ray]: crt heap[282096 K], process heap[382472 K], game lua[6175 K], render[1113 K]
+* [x-ray]: economy: strings[9469 K], smem[6665 K]
+* MEMORY USAGE: 283716 K
+* End of synchronization A[1] R[1]
+* phase time: 61 ms
+* phase cmem: 274506 K
+Сервер: Загрузка симуляции жизни...
+* phase time: 4 ms
+* phase cmem: 274506 K
+Загрузка игры "user_quicksave.sav"...
+* Loading spawn registry...
+* 151 spawn points are successfully loaded
+* Loading objects...
+* 1299 objects are successfully loaded
+* Game user_quicksave is successfully loaded from file 'appdata\savedgames\user_quicksave.sav' (0.375s)
+* phase time: 375 ms
+* phase cmem: 282947 K
+Сервер: Соединение...
+* phase time: 3 ms
+* phase cmem: 282947 K
+Клиент: Синхронизация...
+* phase time: 3 ms
+* phase cmem: 282947 K
+* [win32]: free[2973084 K], reserved[155680 K], committed[1065476 K]
+* [ D3D ]: textures[236946 K]
+* [x-ray]: crt heap[282946 K], process heap[383716 K], game lua[6173 K], render[1195 K]
+* [x-ray]: economy: strings[9469 K], smem[6665 K]
+* MEMORY USAGE: 284300 K
+* End of synchronization A[1] R[1]
+* phase time: 59 ms
+* phase cmem: 274387 K
+Сервер: Загрузка симуляции жизни...
+* phase time: 4 ms
+* phase cmem: 274387 K
+Загрузка игры "user_quicksave.sav"...
+* Loading spawn registry...
+* 151 spawn points are successfully loaded
+* Loading objects...
+* 1299 objects are successfully loaded
+* Game user_quicksave is successfully loaded from file 'appdata\savedgames\user_quicksave.sav' (0.385s)
+* phase time: 384 ms
+* phase cmem: 282796 K
+Сервер: Соединение...
+* phase time: 4 ms
+* phase cmem: 282796 K
+Клиент: Синхронизация...
+* phase time: 3 ms
+* phase cmem: 282796 K
+* [win32]: free[2973008 K], reserved[153432 K], committed[1067800 K]
+* [ D3D ]: textures[236946 K]
+* [x-ray]: crt heap[282795 K], process heap[383808 K], game lua[6175 K], render[1253 K]
+* [x-ray]: economy: strings[9470 K], smem[6665 K]
+* MEMORY USAGE: 284532 K
+* End of synchronization A[1] R[1]
+- Disconnect
+- Destroying level
+DestroySingleton::RefCounter: 0
+DestroySingleton::RefCounter: 0
+Input:  1
+Config-file [appdata\user.ltx] saved successfully
+Destroying Direct3D...
+* RM_Dump: textures  : 0
+* RM_Dump: rtargets  : 0
+* RM_Dump: vs        : 0
+* RM_Dump: ps        : 0
+* RM_Dump: dcl       : 0
+* RM_Dump: states    : 0
+* RM_Dump: tex_list  : 0
+* RM_Dump: matrices  : 0
+* RM_Dump: lst_constants: 0
+* RM_Dump: v_passes  : 0
+* RM_Dump: v_elements: 0
+* RM_Dump: v_shaders : 0
+refCount:pBaseZB 1
+refCount:pBaseRT 1
+DeviceREF: 1
