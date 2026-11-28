@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<tele_com>
+    <Static1 x="450" y="189" width="309" height="418" stretch="1">
+        <texture>ui_PDA</texture>
+        <button1 x="92" y="143" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">tele_com_button_1</text>
+        </button1>
+        <button2 x="92" y="192" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">tele_com_button_2</text>
+        </button2>
+        <button3 x="92" y="238" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">tele_com_button_3</text>
+        </button3>
+        <button4 x="92" y="282" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">tele_com_button_4</text>
+        </button4>
+        <Static2 x="92" y="42" width="128" height="19" stretch="1">
+            <text font="letterica16" r="215" g="195" b="170" complex_mode="1">tele_com_text</text>
+        </Static2>
+    </Static1>
+</tele_com>

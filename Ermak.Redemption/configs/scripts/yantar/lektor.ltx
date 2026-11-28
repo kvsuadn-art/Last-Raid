@@ -1,0 +1,62 @@
+[logic]
+active = walker@1
+post_combat_time = 0,0
+level_spot = quest_npc
+[no_smart]
+
+[walker@1]
+path_walk = yan_lektor_pos
+path_look = yan_lektor_look
+invulnerable = true
+combat_ignore_cond = always
+meet = no_meet
+on_info = {+yan_attack2} walker@2
+
+[walker@2]
+path_walk = yan_lektor_pos
+path_look = yan_lektor_look
+invulnerable = true
+meet = no_meet
+on_info = {+quest_18_done} walker@3
+
+[walker@3]
+path_walk = yan_lektor_pos
+path_look = yan_lektor_look
+invulnerable = true
+meet = no_meet
+on_info = {=dist_to_actor_le(10)} karavan@1 %+quest_19_done1%
+
+[karavan@1]
+close_dist = 2
+near_dist = 10
+faraway_dist = 31
+close_state = guard
+near_state = rush
+faraway_state = sprint
+wait_state = rush
+look_on_actor = true
+radius = 3
+no_loot = true
+invulnerable = true
+on_info = {+quest_19_done} walker@4
+
+[walker@4]
+path_walk = yan_lektor_pos2
+path_look = yan_lektor_look2
+invulnerable = true
+meet = no_meet
+on_info = {+quest_20_done} karavan@2
+
+[karavan@2]
+close_dist = 2
+near_dist = 10
+faraway_dist = 31
+close_state = guard
+near_state = rush
+faraway_state = sprint
+wait_state = rush
+look_on_actor = true
+radius = 3
+no_loot = true
+invulnerable = true
+on_info = {+quest_23} nil

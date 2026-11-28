@@ -1,0 +1,8 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {=actor_has_item(mar_cerkov_glav_pda)} sr_idle@1 %+quest_10_done =play_sound(news_46) =news_46%
+
+[sr_idle@1]
+

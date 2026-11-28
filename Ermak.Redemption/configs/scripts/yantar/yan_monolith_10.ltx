@@ -1,0 +1,17 @@
+[logic]
+active = walker@1
+post_combat_time = 0,0
+on_death = death
+[no_smart]
+
+[death]
+on_info = %+yan_death_20%
+
+[walker@1]
+path_walk = yan_attack_10
+meet = no_meet
+on_info = {+yan_attack2} walker@2
+
+[walker@2]
+path_walk = yan_attack_10
+meet = no_meet

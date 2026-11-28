@@ -1,0 +1,26 @@
+[logic]
+active = walker@1
+post_combat_time = 0,0
+on_death = death
+[no_smart]
+
+[death]
+on_info = %+red_death_1%
+
+[walker@1]
+path_walk = red_mon_1_pos
+meet = no_meet
+combat_ignore_cond = always
+on_info = {+quest_24_done1} walker@2
+
+[walker@2]
+path_walk = red_mon_1_pos
+path_look = red_mon_1_look
+meet = no_meet
+combat_ignore_cond = always
+on_timer = 3000 | walker@3 %=drop_npc_item(wpn_rpg7)%
+
+[walker@3]
+path_walk = red_mon_1_pos
+meet = no_meet
+

@@ -1,0 +1,18 @@
+[logic]
+active = karavan
+post_combat_time = 0,0
+[no_smart]
+
+[karavan]
+close_dist = 2
+near_dist = 10
+faraway_dist = 31
+close_state = guard
+near_state = rush
+faraway_state = sprint
+wait_state = rush
+look_on_actor = true
+radius = 3
+no_loot = true
+on_info = {+quest_24_done} nil %=kill_npc%
+

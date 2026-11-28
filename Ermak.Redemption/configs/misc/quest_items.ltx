@@ -1,0 +1,498 @@
+[sleepingbag]:identity_immunities
+GroupControlSection	= spawn_group
+discovery_dependency =
+$spawn 			= "food and drugs\sleepingbag"
+$prefetch 		= 32
+class			= II_ANTIR
+cform           = skeleton
+visual          = dynamics\equipments\item_spalnik.ogf
+description		= st_sleepingbag
+
+inv_name			= st_sleepingbag
+inv_name_short		= st_sleepingbag
+inv_weight			= 2.0
+
+inv_grid_width     = 2
+inv_grid_height    = 2
+inv_grid_x         = 29
+inv_grid_y         = 48
+cost				= 0
+can_trade			= false
+quest_item      	= true
+
+; eatable item
+eat_health = 0
+eat_satiety = 0
+eat_power = 0
+eat_radiation = 0
+wounds_heal_perc = 0
+eat_portions_num = 1
+
+; food item
+animation_slot		= 4
+
+;hud item
+hud = wpn_vodka_hud
+
+[repair_wpn]:identity_immunities
+GroupControlSection	= spawn_group
+discovery_dependency =
+$spawn 			= "food and drugs\repair_wpn"
+$prefetch 		= 32
+class			= II_ANTIR
+cform           = skeleton
+visual          = dynamics\devices\dev_merger\dev_merger.ogf
+description		= repair_wpn_text
+
+inv_name			= repair_wpn_name
+inv_name_short		= repair_wpn_name
+inv_weight			= 1.0
+
+inv_grid_width     = 3
+inv_grid_height    = 2
+inv_grid_x         = 3
+inv_grid_y         = 56
+cost				= 2500
+
+; eatable item
+eat_health = 0
+eat_satiety = 0
+eat_power = -0.5
+eat_radiation = 0
+wounds_heal_perc = 0
+eat_portions_num = 1
+
+; food item
+animation_slot		= 4
+
+;hud item
+hud = wpn_vodka_hud
+
+
+[repair_outfit]:identity_immunities
+GroupControlSection	= spawn_group
+discovery_dependency =
+$spawn 			= "food and drugs\repair_outfit"
+$prefetch 		= 32
+class			= II_ANTIR
+cform           = skeleton
+visual          = dynamics\devices\dev_merger\dev_merger.ogf
+description		= repair_outfit_text
+
+inv_name			= repair_outfit_name
+inv_name_short		= repair_outfit_name
+inv_weight			= 4.0
+
+inv_grid_width     = 3
+inv_grid_height    = 2
+inv_grid_x         = 0
+inv_grid_y         = 56
+cost				= 4000
+
+; eatable item
+eat_health = 0
+eat_satiety = 0
+eat_power = -0.5
+eat_radiation = 0
+wounds_heal_perc = 0
+eat_portions_num = 1
+
+; food item
+animation_slot		= 4
+
+;hud item
+hud = wpn_vodka_hud
+
+
+
+[mar_scien_pda]:device_pda
+$spawn 				= "quest_items\mar_scien_pda"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= news_47_name
+inv_name_short		= news_47_name
+description			= news_47_text
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 4
+inv_grid_height    = 1
+inv_grid_x         = 35
+inv_grid_y         = 66
+
+
+[mar_scien_pda2]:device_pda
+$spawn 				= "quest_items\mar_scien_pda2"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mar_scien_pda2_name
+inv_name_short		= mar_scien_pda2_name
+description			= mar_scien_pda2_text
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 35
+inv_grid_y         = 66
+
+
+[mar_cerkov_glav_pda]:device_pda
+$spawn 				= "quest_items\mar_cerkov_glav_pda"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= news_46_name
+inv_name_short		= news_46_name
+description			= news_46_text
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 38
+inv_grid_y         = 69
+
+[mina1]:device_pda
+$spawn 				= "quest_items\mina1"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mina_name
+inv_name_short		= mina_name
+description			= mina_name
+inv_weight			= 1
+quest_item = true
+cost				= 0
+
+inv_grid_width     = 1
+inv_grid_height    = 1
+inv_grid_x         = 15
+inv_grid_y         = 53
+
+[mina2]:device_pda
+$spawn 				= "quest_items\mina2"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mina_name
+inv_name_short		= mina_name
+description			= mina_name
+inv_weight			= 1
+quest_item = true
+cost				= 0
+
+inv_grid_width     = 1
+inv_grid_height    = 1
+inv_grid_x         = 15
+inv_grid_y         = 53
+
+[mina3]:device_pda
+$spawn 				= "quest_items\mina3"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mina_name
+inv_name_short		= mina_name
+description			= mina_name
+inv_weight			= 1
+quest_item = true
+cost				= 0
+
+inv_grid_width     = 1
+inv_grid_height    = 1
+inv_grid_x         = 15
+inv_grid_y         = 53
+
+[quest_item_21]:device_pda
+$spawn 				= "quest_items\quest_item_21"
+$prefetch 			= 16
+visual				= dynamics\artefacts\af_electra_moonlight.ogf
+inv_name			= quest_item_21_name
+inv_name_short		= quest_item_21_name
+description			= quest_item_21_name
+inv_weight			= 0.1
+quest_item = true
+cost				= 0
+
+inv_grid_width     = 1
+inv_grid_height    = 1
+inv_grid_x         = 13
+inv_grid_y         = 23
+
+[quest_item_22]:device_pda
+$spawn 				= "quest_items\quest_item_22"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= quest_item_22_name
+inv_name_short		= quest_item_22_name
+description			= quest_item_22_name
+inv_weight			= 0.1
+quest_item = true
+cost				= 0
+
+inv_grid_width     = 1
+inv_grid_height    = 2
+inv_grid_x         = 29
+inv_grid_y         = 68
+
+
+[esc_dead_pda_1]:device_pda
+$spawn 				= "quest_items\esc_dead_pda_1"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= esc_dead_pda_name_1
+inv_name_short		= esc_dead_pda_name_1
+description			= esc_dead_pda_text_1
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 36
+inv_grid_y         = 76
+
+[esc_dead_pda_2]:device_pda
+$spawn 				= "quest_items\esc_dead_pda_2"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= esc_dead_pda_name_2
+inv_name_short		= esc_dead_pda_name_2
+description			= esc_dead_pda_text_2
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 38
+inv_grid_y         = 76
+
+[esc_dead_pda_3]:device_pda
+$spawn 				= "quest_items\esc_dead_pda_3"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= esc_dead_pda_name_3
+inv_name_short		= esc_dead_pda_name_3
+description			= esc_dead_pda_text_3
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 40
+inv_grid_y         = 76
+
+[esc_dead_pda_4]:device_pda
+$spawn 				= "quest_items\esc_dead_pda_4"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= esc_dead_pda_name_4
+inv_name_short		= esc_dead_pda_name_4
+description			= esc_dead_pda_text_4
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 42
+inv_grid_y         = 76
+
+[esc_dead_pda_5]:device_pda
+$spawn 				= "quest_items\esc_dead_pda_5"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= esc_dead_pda_name_5
+inv_name_short		= esc_dead_pda_name_5
+description			= esc_dead_pda_text_5
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 44
+inv_grid_y         = 76
+
+[mar_dead_pda_1]:device_pda
+$spawn 				= "quest_items\mar_dead_pda_1"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mar_dead_pda_name_1
+inv_name_short		= mar_dead_pda_name_1
+description			= mar_dead_pda_text_1
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 46
+inv_grid_y         = 76
+
+[mar_dead_pda_2]:device_pda
+$spawn 				= "quest_items\mar_dead_pda_2"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mar_dead_pda_name_2
+inv_name_short		= mar_dead_pda_name_2
+description			= mar_dead_pda_text_2
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 48
+inv_grid_y         = 76
+
+[mar_dead_pda_3]:device_pda
+$spawn 				= "quest_items\mar_dead_pda_3"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= mar_dead_pda_name_3
+inv_name_short		= mar_dead_pda_name_3
+description			= mar_dead_pda_text_3
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 50
+inv_grid_y         = 76
+
+[agr_dead_pda_1]:device_pda
+$spawn 				= "quest_items\agr_dead_pda_1"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= agr_dead_pda_name_1
+inv_name_short		= agr_dead_pda_name_1
+description			= agr_dead_pda_text_1
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 36
+inv_grid_y         = 77
+
+[agr_dead_pda_2]:device_pda
+$spawn 				= "quest_items\agr_dead_pda_2"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= agr_dead_pda_name_2
+inv_name_short		= agr_dead_pda_name_2
+description			= agr_dead_pda_text_2
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 38
+inv_grid_y         = 77
+
+[agr_dead_pda_3]:device_pda
+$spawn 				= "quest_items\agr_dead_pda_3"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= agr_dead_pda_name_3
+inv_name_short		= agr_dead_pda_name_3
+description			= agr_dead_pda_text_3
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 40
+inv_grid_y         = 77
+
+[agr_dead_pda_4]:device_pda
+$spawn 				= "quest_items\agr_dead_pda_4"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= agr_dead_pda_name_4
+inv_name_short		= agr_dead_pda_name_4
+description			= agr_dead_pda_text_4
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 42
+inv_grid_y         = 77
+
+[agr_dead_pda_5]:device_pda
+$spawn 				= "quest_items\agr_dead_pda_5"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= agr_dead_pda_name_5
+inv_name_short		= agr_dead_pda_name_5
+description			= agr_dead_pda_text_5
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 44
+inv_grid_y         = 77
+
+[yan_dead_pda_1]:device_pda
+$spawn 				= "quest_items\yan_dead_pda_1"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= yan_dead_pda_name_1
+inv_name_short		= yan_dead_pda_name_1
+description			= yan_dead_pda_text_1
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 46
+inv_grid_y         = 77
+
+[yan_dead_pda_2]:device_pda
+$spawn 				= "quest_items\yan_dead_pda_2"
+$prefetch 			= 16
+visual				= dynamics\devices\dev_pda\dev_pda.ogf
+inv_name			= yan_dead_pda_name_2
+inv_name_short		= yan_dead_pda_name_2
+description			= yan_dead_pda_text_2
+inv_weight			= 0.1
+quest_item = false
+cost				= 0
+
+inv_grid_width     = 2
+inv_grid_height    = 1
+inv_grid_x         = 48
+inv_grid_y         = 77
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

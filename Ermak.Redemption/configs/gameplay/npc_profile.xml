@@ -1,0 +1,994 @@
+﻿<?xml version='1.0' encoding="UTF-8"?>
+
+<xml>
+	<!-- 
+	<character id="">
+		<class></class>
+	</character>
+	-->
+
+<character id="yan_stalker_sakharov">
+		     <class>yan_stalker_sakharov</class>
+<specific_character>yan_stalker_sakharov</specific_character>
+	</character>
+	
+	 <character id="der_stalker_1">
+		     <class>der_stalker_1</class>
+<specific_character>der_stalker_1</specific_character>
+	</character>
+	
+	 <character id="der_stalker_2">
+		     <class>der_stalker_2</class>
+<specific_character>der_stalker_2</specific_character>
+	</character>
+	
+	 <character id="der_stalker_3">
+		     <class>der_stalker_3</class>
+<specific_character>der_stalker_3</specific_character>
+	</character>
+	
+	 <character id="der_stalker_4">
+		     <class>der_stalker_4</class>
+<specific_character>der_stalker_4</specific_character>
+	</character>
+	
+	 <character id="der_stalker_5">
+		     <class>der_stalker_5</class>
+<specific_character>der_stalker_5</specific_character>
+	</character>
+	
+	 <character id="der_stalker_6">
+		     <class>der_stalker_6</class>
+<specific_character>der_stalker_6</specific_character>
+	</character>
+	
+	 <character id="der_stalker_7">
+		     <class>der_stalker_7</class>
+<specific_character>der_stalker_7</specific_character>
+	</character>
+	
+	 <character id="der_stalker_8">
+		     <class>der_stalker_8</class>
+<specific_character>der_stalker_8</specific_character>
+	</character>
+	
+	 <character id="der_stalker_9">
+		     <class>der_stalker_9</class>
+<specific_character>der_stalker_9</specific_character>
+	</character>
+	
+	 <character id="der_stalker_10">
+		     <class>der_stalker_10</class>
+<specific_character>der_stalker_10</specific_character>
+	</character>
+	
+	 <character id="ug_military_1">
+		     <class>ug_military_1</class>
+<specific_character>ug_military_1</specific_character>
+	</character>
+	
+	 <character id="ug_military_2">
+		     <class>ug_military_2</class>
+<specific_character>ug_military_2</specific_character>
+	</character>
+	
+	 <character id="ug_military_3">
+		     <class>ug_military_3</class>
+<specific_character>ug_military_3</specific_character>
+	</character>
+	
+	 <character id="ug_military_4">
+		     <class>ug_military_4</class>
+<specific_character>ug_military_4</specific_character>
+	</character>
+	
+	 <character id="ug_military_5">
+		     <class>ug_military_5</class>
+<specific_character>ug_military_5</specific_character>
+	</character>
+	
+	 <character id="ug_military_6">
+		     <class>ug_military_6</class>
+<specific_character>ug_military_6</specific_character>
+	</character>
+	
+	 <character id="ug_military_7">
+		     <class>ug_military_7</class>
+<specific_character>ug_military_7</specific_character>
+	</character>
+	
+	 <character id="ug_military_8">
+		     <class>ug_military_8</class>
+<specific_character>ug_military_8</specific_character>
+	</character>
+	
+	 <character id="ug_military_9">
+		     <class>ug_military_9</class>
+<specific_character>ug_military_9</specific_character>
+	</character>
+	
+	 <character id="ug_military_10">
+		     <class>ug_military_10</class>
+<specific_character>ug_military_10</specific_character>
+	</character>	
+	
+	 <character id="mira">
+		     <class>mira</class>
+<specific_character>mira</specific_character>
+	</character>
+		
+	<character id="prizrak">
+		<class>prizrak</class>
+<specific_character>prizrak</specific_character>
+	</character>
+		
+	<character id="stalker_dead1">
+		<class>stalker_dead1</class>
+	</character>
+	<character id="stalker_dead2">
+		<class>stalker_dead2</class>
+	</character>
+	<character id="stalker_dead3">
+		<class>stalker_dead3</class>
+	</character>
+	
+	
+	<character id="esc_monolith_1">
+		<class>esc_monolith_1</class>
+	</character>
+	<character id="esc_monolith_2">
+		<class>esc_monolith_2</class>
+	</character>
+	<character id="esc_monolith_3">
+		<class>esc_monolith_3</class>
+	</character>
+	<character id="esc_monolith_4">
+		<class>esc_monolith_4</class>
+	</character>
+	<character id="esc_monolith_5">
+		<class>esc_monolith_5</class>
+	</character>
+	<character id="esc_monolith_6">
+		<class>esc_monolith_6</class>
+	</character>
+	<character id="esc_monolith_7">
+		<class>esc_monolith_7</class>
+	</character>
+	<character id="esc_monolith_8">
+		<class>esc_monolith_8</class>
+	</character>
+	<character id="esc_monolith_9">
+		<class>esc_monolith_9</class>
+	</character>
+	<character id="esc_monolith_10">
+		<class>esc_monolith_10</class>
+	</character>
+	<character id="mar_bandit_ug_1">
+		<class>mar_bandit_ug_1</class>
+	</character>
+	<character id="mar_bandit_ug_2">
+		<class>mar_bandit_ug_2</class>
+	</character>
+	<character id="mar_bandit_ug_3">
+		<class>mar_bandit_ug_3</class>
+	</character>
+	<character id="mar_bandit_ug_4">
+		<class>mar_bandit_ug_4</class>
+	</character>
+	<character id="mar_bandit_ug_5">
+		<class>mar_bandit_ug_5</class>
+	</character>
+	<character id="mar_bandit_nasos_1">
+		<class>mar_bandit_nasos_1</class>
+	</character>
+	<character id="mar_bandit_nasos_2">
+		<class>mar_bandit_nasos_2</class>
+	</character>
+	<character id="mar_bandit_nasos_3">
+		<class>mar_bandit_nasos_3</class>
+	</character>
+	<character id="mar_bandit_nasos_4">
+		<class>mar_bandit_nasos_4</class>
+	</character>
+	<character id="mar_bandit_nasos_5">
+		<class>mar_bandit_nasos_5</class>
+	</character>
+	<character id="mar_bandit_zgor_1">
+		<class>mar_bandit_zgor_1</class>
+	</character>
+	<character id="mar_bandit_zgor_2">
+		<class>mar_bandit_zgor_2</class>
+	</character>
+	<character id="mar_bandit_zgor_3">
+		<class>mar_bandit_zgor_3</class>
+	</character>
+	<character id="mar_bandit_zgor_4">
+		<class>mar_bandit_zgor_4</class>
+	</character>
+	<character id="mar_bandit_zgor_5">
+		<class>mar_bandit_zgor_5</class>
+	</character>
+	<character id="mar_bandit_sever_1">
+		<class>mar_bandit_sever_1</class>
+	</character>
+	<character id="mar_bandit_sever_2">
+		<class>mar_bandit_sever_2</class>
+	</character>
+	<character id="mar_bandit_sever_3">
+		<class>mar_bandit_sever_3</class>
+	</character>
+	<character id="mar_bandit_sever_4">
+		<class>mar_bandit_sever_4</class>
+	</character>
+	<character id="mar_bandit_sever_5">
+		<class>mar_bandit_sever_5</class>
+	</character>
+	<character id="mar_stalker_uniq">
+		<class>mar_stalker_uniq</class>
+	</character>
+	<character id="mar_bandit_meh_1">
+		<class>mar_bandit_meh_1</class>
+	</character>
+	<character id="mar_bandit_meh_2">
+		<class>mar_bandit_meh_2</class>
+	</character>
+	<character id="mar_bandit_meh_3">
+		<class>mar_bandit_meh_3</class>
+	</character>
+	<character id="mar_bandit_meh_4">
+		<class>mar_bandit_meh_4</class>
+	</character>
+	<character id="mar_bandit_meh_5">
+		<class>mar_bandit_meh_5</class>
+	</character>
+	<character id="mar_bandit_meh_6">
+		<class>mar_bandit_meh_6</class>
+	</character>
+	<character id="mar_bandit_meh_7">
+		<class>mar_bandit_meh_7</class>
+	</character>
+	<character id="mar_bandit_meh_8">
+		<class>mar_bandit_meh_8</class>
+	</character>
+	<character id="mar_bandit_agr_1">
+		<class>mar_bandit_agr_1</class>
+	</character>
+	<character id="mar_bandit_agr_2">
+		<class>mar_bandit_agr_2</class>
+	</character>
+	<character id="mar_bandit_agr_3">
+		<class>mar_bandit_agr_3</class>
+	</character>
+	<character id="mar_bandit_dal_1">
+		<class>mar_bandit_dal_1</class>
+	</character>
+	<character id="mar_bandit_dal_2">
+		<class>mar_bandit_dal_2</class>
+	</character>
+	<character id="mar_bandit_dal_3">
+		<class>mar_bandit_dal_3</class>
+	</character>
+	<character id="mar_bandit_dal_4">
+		<class>mar_bandit_dal_4</class>
+	</character>
+	<character id="mar_bandit_dal_5">
+		<class>mar_bandit_dal_5</class>
+	</character>
+	<character id="mar_bandit_dal_6">
+		<class>mar_bandit_dal_6</class>
+	</character>
+	<character id="mar_bandit_raz_1">
+		<class>mar_bandit_raz_1</class>
+	</character>
+	<character id="mar_bandit_raz_2">
+		<class>mar_bandit_raz_2</class>
+	</character>
+	<character id="mar_bandit_raz_3">
+		<class>mar_bandit_raz_3</class>
+	</character>
+	<character id="mar_bandit_raz_4">
+		<class>mar_bandit_raz_4</class>
+	</character>
+	<character id="mar_stalker_1">
+		<class>mar_stalker_1</class>
+	</character>
+	<character id="mar_stalker_2">
+		<class>mar_stalker_2</class>
+	</character>
+	<character id="mar_stalker_3">
+		<class>mar_stalker_3</class>
+	</character>
+	<character id="mar_cerkov_1">
+		<class>mar_cerkov_1</class>
+	</character>
+	<character id="mar_cerkov_2">
+		<class>mar_cerkov_2</class>
+	</character>
+	<character id="mar_cerkov_3">
+		<class>mar_cerkov_3</class>
+	</character>
+	<character id="mar_cerkov_4">
+		<class>mar_cerkov_4</class>
+	</character>
+	<character id="mar_cerkov_5">
+		<class>mar_cerkov_5</class>
+	</character>
+	<character id="mar_cerkov_glav">
+		<class>mar_cerkov_glav</class>
+	</character>
+	<character id="mar_scien">
+		<class>mar_scien</class>
+	</character>
+	<character id="mar_scien_dead">
+		<class>mar_scien_dead</class>
+	</character>
+	<character id="agr_dolg_glav">
+		<class>agr_dolg_glav</class>
+	</character>
+	<character id="agr_dolg_1">
+		<class>agr_dolg_1</class>
+	</character>
+	<character id="agr_dolg_2">
+		<class>agr_dolg_2</class>
+	</character>
+	<character id="agr_dolg_3">
+		<class>agr_dolg_3</class>
+	</character>
+	<character id="agr_dolg_4">
+		<class>agr_dolg_4</class>
+	</character>
+	<character id="agr_dolg_5">
+		<class>agr_dolg_5</class>
+	</character>
+	<character id="agr_dolg_6">
+		<class>agr_dolg_6</class>
+	</character>
+	<character id="agr_dolg_7">
+		<class>agr_dolg_7</class>
+	</character>
+	<character id="agr_dolg_8">
+		<class>agr_dolg_8</class>
+	</character>
+	<character id="agr_dolg_9">
+		<class>agr_dolg_9</class>
+	</character>
+	<character id="agr_dolg_10">
+		<class>agr_dolg_10</class>
+	</character>
+	<character id="agr_mon_1">
+		<class>agr_mon_1</class>
+	</character>
+	<character id="agr_mon_2">
+		<class>agr_mon_2</class>
+	</character>
+	<character id="agr_mon_3">
+		<class>agr_mon_3</class>
+	</character>
+	<character id="agr_mon_4">
+		<class>agr_mon_4</class>
+	</character>
+	<character id="agr_mon_5">
+		<class>agr_mon_5</class>
+	</character>
+	<character id="agr_mon_6">
+		<class>agr_mon_6</class>
+	</character>
+	<character id="agr_mon_7">
+		<class>agr_mon_7</class>
+	</character>
+	<character id="agr_mon_8">
+		<class>agr_mon_8</class>
+	</character>
+	<character id="agr_mon_9">
+		<class>agr_mon_9</class>
+	</character>
+	<character id="agr_mon_10">
+		<class>agr_mon_10</class>
+	</character>
+	<character id="agr_stalker_1">
+		<class>agr_stalker_1</class>
+	</character>
+	<character id="agr_stalker_2">
+		<class>agr_stalker_2</class>
+	</character>
+	<character id="agr_stalker_3">
+		<class>agr_stalker_3</class>
+	</character>
+	<character id="agr_stalker_4">
+		<class>agr_stalker_4</class>
+	</character>
+	<character id="agr_stalker_5">
+		<class>agr_stalker_5</class>
+	</character>
+	<character id="agr_freedom_1">
+		<class>agr_freedom_1</class>
+	</character>
+	<character id="agr_freedom_2">
+		<class>agr_freedom_2</class>
+	</character>
+	<character id="agr_freedom_3">
+		<class>agr_freedom_3</class>
+	</character>
+	<character id="agr_freedom_4">
+		<class>agr_freedom_4</class>
+	</character>
+	<character id="agr_freedom_5">
+		<class>agr_freedom_5</class>
+	</character>
+	<character id="yan_monolith_1">
+		<class>yan_monolith_1</class>
+	</character>
+	<character id="yan_monolith_2">
+		<class>yan_monolith_2</class>
+	</character>
+	<character id="yan_monolith_3">
+		<class>yan_monolith_3</class>
+	</character>
+	<character id="yan_monolith_4">
+		<class>yan_monolith_4</class>
+	</character>
+	<character id="yan_monolith_5">
+		<class>yan_monolith_5</class>
+	</character>
+	<character id="yan_monolith_6">
+		<class>yan_monolith_6</class>
+	</character>
+	<character id="yan_monolith_7">
+		<class>yan_monolith_7</class>
+	</character>
+	<character id="yan_monolith_8">
+		<class>yan_monolith_8</class>
+	</character>
+	<character id="yan_monolith_9">
+		<class>yan_monolith_9</class>
+	</character>
+	<character id="yan_monolith_10">
+		<class>yan_monolith_10</class>
+	</character>
+	<character id="yan_zombie_1">
+		<class>yan_zombie_1</class>
+	</character>
+	<character id="yan_zombie_2">
+		<class>yan_zombie_2</class>
+	</character>
+	<character id="yan_zombie_3">
+		<class>yan_zombie_3</class>
+	</character>
+	<character id="yan_zombie_4">
+		<class>yan_zombie_4</class>
+	</character>
+	<character id="yan_zombie_5">
+		<class>yan_zombie_5</class>
+	</character>
+	<character id="yan_zombie_6">
+		<class>yan_zombie_6</class>
+	</character>
+	<character id="yan_zombie_7">
+		<class>yan_zombie_7</class>
+	</character>
+	<character id="yan_zombie_8">
+		<class>yan_zombie_8</class>
+	</character>
+	<character id="yan_zombie_9">
+		<class>yan_zombie_9</class>
+	</character>
+	<character id="yan_zombie_10">
+		<class>yan_zombie_10</class>
+	</character>
+	<character id="yan_zombie_11">
+		<class>yan_zombie_11</class>
+	</character>
+	<character id="yan_zombie_12">
+		<class>yan_zombie_12</class>
+	</character>
+	<character id="yan_zombie_13">
+		<class>yan_zombie_13</class>
+	</character>
+	<character id="yan_zombie_14">
+		<class>yan_zombie_14</class>
+	</character>
+	<character id="yan_zombie_15">
+		<class>yan_zombie_15</class>
+	</character>
+	<character id="yan_zombie_16">
+		<class>yan_zombie_16</class>
+	</character>
+	<character id="yan_zombie_17">
+		<class>yan_zombie_17</class>
+	</character>
+	<character id="yan_zombie_18">
+		<class>yan_zombie_18</class>
+	</character>
+	<character id="yan_zombie_19">
+		<class>yan_zombie_19</class>
+	</character>
+	<character id="yan_zombie_20">
+		<class>yan_zombie_20</class>
+	</character>
+	<character id="lektor">
+		<class>lektor</class>
+	</character>
+	<character id="naem_1">
+		<class>naem_1</class>
+	</character>
+	<character id="naem_2">
+		<class>naem_2</class>
+	</character>
+	<character id="naem_3">
+		<class>naem_3</class>
+	</character>
+	<character id="naem_4">
+		<class>naem_4</class>
+	</character>
+	<character id="yan_dolg_1">
+		<class>yan_dolg_1</class>
+	</character>
+	<character id="yan_dolg_2">
+		<class>yan_dolg_2</class>
+	</character>
+	<character id="yan_scien_1">
+		<class>yan_scien_1</class>
+	</character>
+	<character id="yan_scien_2">
+		<class>yan_scien_2</class>
+	</character>
+	<character id="red_dolg_1">
+		<class>red_dolg_1</class>
+	</character>
+	<character id="red_dolg_2">
+		<class>red_dolg_2</class>
+	</character>
+	<character id="red_dolg_3">
+		<class>red_dolg_3</class>
+	</character>
+	<character id="red_dolg_4">
+		<class>red_dolg_4</class>
+	</character>
+	<character id="red_dolg_5">
+		<class>red_dolg_5</class>
+	</character>
+	<character id="red_mon_1">
+		<class>red_mon_1</class>
+	</character>
+	<character id="red_mon_2">
+		<class>red_mon_2</class>
+	</character>
+	<character id="red_mon_3">
+		<class>red_mon_3</class>
+	</character>
+	<character id="red_mon_4">
+		<class>red_mon_4</class>
+	</character>
+	<character id="red_mon_5">
+		<class>red_mon_5</class>
+	</character>
+	<character id="red_mon_6">
+		<class>red_mon_6</class>
+	</character>
+	<character id="red_mon_7">
+		<class>red_mon_7</class>
+	</character>
+	<character id="red_mon_8">
+		<class>red_mon_8</class>
+	</character>
+	<character id="lim_mon_1">
+		<class>lim_mon_1</class>
+	</character>
+	<character id="lim_mon_2">
+		<class>lim_mon_2</class>
+	</character>
+	<character id="lim_mon_3">
+		<class>lim_mon_3</class>
+	</character>
+	<character id="lim_mon_4">
+		<class>lim_mon_4</class>
+	</character>
+	<character id="lim_mon_5">
+		<class>lim_mon_5</class>
+	</character>
+	<character id="lim_mon_6">
+		<class>lim_mon_6</class>
+	</character>
+	<character id="lim_mon_7">
+		<class>lim_mon_7</class>
+	</character>
+	<character id="lim_mon_8">
+		<class>lim_mon_8</class>
+	</character>
+	<character id="lim_mon_9">
+		<class>lim_mon_9</class>
+	</character>
+	<character id="lim_mon_10">
+		<class>lim_mon_10</class>
+	</character>
+	<character id="lim_mon_11">
+		<class>lim_mon_11</class>
+	</character>
+	<character id="lim_mon_12">
+		<class>lim_mon_12</class>
+	</character>
+	<character id="lim_mon_13">
+		<class>lim_mon_13</class>
+	</character>
+	<character id="lim_mon_14">
+		<class>lim_mon_14</class>
+	</character>
+	<character id="lim_mon_15">
+		<class>lim_mon_15</class>
+	</character>
+	<character id="lim_mon_16">
+		<class>lim_mon_16</class>
+	</character>
+	<character id="lim_mon_17">
+		<class>lim_mon_17</class>
+	</character>
+	<character id="lim_mon_18">
+		<class>lim_mon_18</class>
+	</character>
+	<character id="lim_mon_19">
+		<class>lim_mon_19</class>
+	</character>
+	<character id="lim_mon_20">
+		<class>lim_mon_20</class>
+	</character>
+	<character id="lim_mon_21">
+		<class>lim_mon_21</class>
+	</character>
+	<character id="lim_mon_22">
+		<class>lim_mon_22</class>
+	</character>
+	<character id="lim_mon_23">
+		<class>lim_mon_23</class>
+	</character>
+	<character id="lim_mon_24">
+		<class>lim_mon_24</class>
+	</character>
+	<character id="lim_mon_25">
+		<class>lim_mon_25</class>
+	</character>
+	<character id="lim_mon_26">
+		<class>lim_mon_26</class>
+	</character>
+	<character id="lim_mon_27">
+		<class>lim_mon_27</class>
+	</character>
+	<character id="lim_mon_28">
+		<class>lim_mon_28</class>
+	</character>
+	<character id="lim_mon_29">
+		<class>lim_mon_29</class>
+	</character>
+	<character id="lim_mon_30">
+		<class>lim_mon_30</class>
+	</character>
+	<character id="lim_mon_voln_1">
+		<class>lim_mon_voln_1</class>
+	</character>
+	<character id="lim_mon_voln_2">
+		<class>lim_mon_voln_2</class>
+	</character>
+	<character id="lim_mon_voln_3">
+		<class>lim_mon_voln_3</class>
+	</character>
+	<character id="lim_mon_voln_4">
+		<class>lim_mon_voln_4</class>
+	</character>
+	<character id="lim_mon_voln_5">
+		<class>lim_mon_voln_5</class>
+	</character>
+	<character id="lim_mon_voln_6">
+		<class>lim_mon_voln_6</class>
+	</character>
+	<character id="lim_mon_voln_7">
+		<class>lim_mon_voln_7</class>
+	</character>
+	<character id="lim_mon_voln_8">
+		<class>lim_mon_voln_8</class>
+	</character>
+	<character id="lim_mon_voln_9">
+		<class>lim_mon_voln_9</class>
+	</character>
+	<character id="lim_mon_voln_10">
+		<class>lim_mon_voln_10</class>
+	</character>
+	<character id="lim_mon_voln_11">
+		<class>lim_mon_voln_11</class>
+	</character>
+	<character id="lim_mon_voln_12">
+		<class>lim_mon_voln_12</class>
+	</character>
+	<character id="lim_mon_voln_13">
+		<class>lim_mon_voln_13</class>
+	</character>
+	<character id="lim_mon_voln_14">
+		<class>lim_mon_voln_14</class>
+	</character>
+	<character id="lim_mon_voln_15">
+		<class>lim_mon_voln_15</class>
+	</character>
+
+	
+	<character id="esc_dead_1">
+		<class>esc_dead_1</class>
+	</character>
+	<character id="esc_dead_2">
+		<class>esc_dead_2</class>
+	</character>
+	<character id="esc_dead_3">
+		<class>esc_dead_3</class>
+	</character>
+	<character id="esc_dead_4">
+		<class>esc_dead_4</class>
+	</character>
+	<character id="esc_dead_5">
+		<class>esc_dead_5</class>
+	</character>
+	<character id="mar_dead_1">
+		<class>mar_dead_1</class>
+	</character>
+	<character id="mar_dead_2">
+		<class>mar_dead_2</class>
+	</character>
+	<character id="mar_dead_3">
+		<class>mar_dead_3</class>
+	</character>
+	<character id="agr_dead_1">
+		<class>agr_dead_1</class>
+	</character>
+	<character id="agr_dead_2">
+		<class>agr_dead_2</class>
+	</character>
+	<character id="agr_dead_3">
+		<class>agr_dead_3</class>
+	</character>
+	<character id="agr_dead_4">
+		<class>agr_dead_4</class>
+	</character>
+	<character id="agr_dead_5">
+		<class>agr_dead_5</class>
+	</character>
+	<character id="yan_dead_1">
+		<class>yan_dead_1</class>
+	</character>
+	<character id="yan_dead_2">
+		<class>yan_dead_2</class>
+	</character>
+
+	
+	
+	
+	
+	<character id="actor">
+		<class>Actor</class>
+		<specific_character>actor</specific_character>
+	</character>
+	<character id="default">
+		<class>Stalker_general</class>
+	</character>
+	<character id="default_veteran">
+		<class>Stalker_general_veteran</class>
+	</character>
+	<character id="mp_actor">
+		<class>mp_actor</class>
+		<specific_character>mp_actor</specific_character>
+	</character>
+	<character id="default_freedom">
+		<class>Stalker_freedom</class>
+	</character>
+	<character id="default_dolg">
+		<class>Stalker_dolg</class>
+	</character>
+	<character id="default_bandit">
+		<class>Stalker_bandit</class>
+	</character>
+	
+		<!-- sim profiles -->
+		<!-- sim duty -->
+	<character id="sim_default_duty_0">
+		<class>sim_default_duty_0</class>
+	</character>
+	<character id="sim_default_duty_1">
+		<class>sim_default_duty_1</class>
+	</character>
+	<character id="sim_default_duty_2">
+		<class>sim_default_duty_2</class>
+	</character>
+	<character id="sim_default_duty_3">
+		<class>sim_default_duty_3</class>
+	</character>
+	<character id="sim_default_duty_4">
+		<class>sim_default_duty_4</class>
+	</character>
+		<!-- sim monolith -->
+	<character id="sim_default_monolith_0">
+		<class>sim_default_monolith_0</class>
+	</character>
+	<character id="sim_default_monolith_1">
+		<class>sim_default_monolith_1</class>
+	</character>
+	<character id="sim_default_monolith_2">
+		<class>sim_default_monolith_2</class>
+	</character>
+	<character id="sim_default_monolith_3">
+		<class>sim_default_monolith_3</class>
+	</character>
+	<character id="sim_default_monolith_4">
+		<class>sim_default_monolith_4</class>
+	</character>
+	
+		<!-- sim freedom -->
+	<character id="sim_default_freedom_0">
+		<class>sim_default_freedom_0</class>
+	</character>
+	<character id="sim_default_freedom_1">
+		<class>sim_default_freedom_1</class>
+	</character>
+	<character id="sim_default_freedom_2">
+		<class>sim_default_freedom_2</class>
+	</character>
+	<character id="sim_default_freedom_3">
+		<class>sim_default_freedom_3</class>
+	</character>
+	<character id="sim_default_freedom_4">
+		<class>sim_default_freedom_4</class>
+	</character>
+	
+		<!-- sim bandit -->
+	<character id="sim_default_bandit_0">
+		<class>sim_default_bandit_0</class>
+	</character>
+	<character id="sim_default_bandit_1">
+		<class>sim_default_bandit_1</class>
+	</character>
+	<character id="sim_default_bandit_2">
+		<class>sim_default_bandit_2</class>
+	</character>
+	<character id="sim_default_bandit_3">
+		<class>sim_default_bandit_3</class>
+	</character>
+	<character id="sim_default_bandit_4">
+		<class>sim_default_bandit_4</class>
+	</character>
+	
+		<!-- sim renegade -->
+	<character id="sim_default_renegade_0">
+		<class>sim_default_renegade_0</class>
+	</character>
+	<character id="sim_default_renegade_1">
+		<class>sim_default_renegade_1</class>
+	</character>
+	<character id="sim_default_renegade_2">
+		<class>sim_default_renegade_2</class>
+	</character>
+	
+		<!-- sim csky -->
+	<character id="sim_default_csky_0">
+		<class>sim_default_csky_0</class>
+	</character>
+	<character id="sim_default_csky_1">
+		<class>sim_default_csky_1</class>
+	</character>
+	<character id="sim_default_csky_2">
+		<class>sim_default_csky_2</class>
+	</character>
+	<character id="sim_default_csky_3">
+		<class>sim_default_csky_3</class>
+	</character>
+	<character id="sim_default_csky_4">
+		<class>sim_default_csky_4</class>
+	</character>
+		<!-- sim stalker -->
+	<character id="sim_default_stalker_0">
+		<class>sim_default_stalker_0</class>
+	</character>
+	<character id="sim_default_stalker_1">
+		<class>sim_default_stalker_1</class>
+	</character>
+	<character id="sim_default_stalker_2">
+		<class>sim_default_stalker_2</class>
+	</character>
+	<character id="sim_default_stalker_3">
+		<class>sim_default_stalker_3</class>
+	</character>
+	<character id="sim_default_stalker_4">
+		<class>sim_default_stalker_4</class>
+	</character>
+		
+		<!-- sim military -->
+	<character id="sim_default_military_0">
+		<class>sim_default_military_0</class>
+	</character>
+	<character id="sim_default_military_1">
+		<class>sim_default_military_1</class>
+	</character>
+	<character id="sim_default_military_2">
+		<class>sim_default_military_2</class>
+	</character>
+	<character id="sim_default_military_3">
+		<class>sim_default_military_3</class>
+	</character>
+	<character id="sim_default_military_3_sniper">
+		<class>sim_default_military_3_sniper</class>
+	</character>
+	<character id="sim_default_military_4">
+		<class>sim_default_military_4</class>
+	</character>
+		
+		<!-- mercenery -->
+	<character id="sim_default_killer_0">
+		<class>sim_default_killer_0</class>
+	</character>
+	<character id="sim_default_killer_1">
+		<class>sim_default_killer_1</class>
+	</character>
+	<character id="sim_default_killer_2">
+		<class>sim_default_killer_2</class>
+	</character>
+	<character id="sim_default_killer_3">
+		<class>sim_default_killer_3</class>
+	</character>
+	<character id="sim_default_killer_4">
+		<class>sim_default_killer_4</class>
+	</character>
+		
+		<!-- sim digger -->
+	<character id="sim_default_digger_0">
+		<class>sim_default_digger_0</class>
+	</character>
+	<character id="sim_default_digger_1">
+		<class>sim_default_digger_1</class>
+	</character>
+	<character id="sim_default_digger_2">
+		<class>sim_default_digger_2</class>
+	</character>
+	<character id="sim_default_digger_3">
+		<class>sim_default_digger_3</class>
+	</character>
+	<character id="sim_default_digger_4">
+		<class>sim_default_digger_4</class>
+	</character>
+	
+	<!-- sim zombied -->
+	<character id="sim_default_zombied_1">
+		<class>sim_default_zombied_1</class>
+	</character>
+	<character id="sim_default_zombied_2">
+		<class>sim_default_zombied_2</class>
+	</character>
+	<character id="sim_default_zombied_3">
+		<class>sim_default_zombied_3</class>
+	</character>
+	<character id="sim_default_zombied_4">
+		<class>sim_default_zombied_4</class>
+	</character>
+	
+	
+  
+		<!-- specifed profiles -->
+  <character id="escape_trader">
+	<class>Trader</class>
+	<specific_character>escape_trader</specific_character>
+  </character>
+  <character id="red_forester">
+	<class>red_forester</class>
+	<specific_character>red_forester_tech</specific_character>
+  </character>
+
+  
+
+		<!-- stancia -->
+	<character id="stc_strelok">
+		<class>stc_strelok</class>
+	</character>
+	<character id="stc_monolith_1">
+		<class>stc_monolith_1</class>
+	</character>
+	<character id="stc_monolith_sniper">
+		<class>stc_monolith_sniper</class>
+	</character>
+	<character id="stc_csky_leader">
+		<class>stc_csky_leader</class>
+	</character>
+
+	
+</xml>

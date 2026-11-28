@@ -1,0 +1,281 @@
+
+  <intro_logo>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\intro_game</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="1" y="1" width="1024" height="768">intro\intro_game</texture>
+      </video_wnd>
+    </item>
+		  
+  </intro_logo>
+  
+<intro_game>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\intro</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\intro</texture>
+      </video_wnd>
+    </item>
+</intro_game>
+
+  <outro>
+    <play_each_item>1</play_each_item>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <_auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <window_name>back</window_name>       
+        <texture>intro\intro_back</texture>       
+      </_auto_static>
+    </global_wnd>   
+      <item type="video">
+        <sound>av\outro</sound>
+        <pause_state>on</pause_state>
+        <can_be_stopped>off</can_be_stopped>
+        <function_on_stop>xr_effects.game_credits</function_on_stop>
+        <video_wnd x="0" y="0" width="1024" height="768" stretch="1">
+          <texture x="0" y="0" width="1024" height="768">intro\outro</texture>
+        </video_wnd>
+        <background x="0" y="0" width="1024" height="768" stretch="1">
+                <texture>intro\intro_back</texture>
+         </background>
+      </item>
+	  
+    </outro>
+
+<sleep_1>
+	<play_each_item>1</play_each_item>
+	<global_wnd x="0" y="0" width="1024" height="768">
+		<auto_static x="0" y="0" width="1024" height="768" stretch="1">
+			<window_name>back</window_name>
+			<texture>intro\intro_back</texture>
+		</auto_static>
+	</global_wnd>
+	
+	<item type="video">
+		<sound>av\sleep_1.ogg</sound>
+		<pause_state>off</pause_state>
+		<can_be_stopped>off</can_be_stopped>
+		<function_on_stop>atmsleep.sleep_stop</function_on_stop>
+		<video_wnd x="0" y="0" width="1024" height="768" stretch="1">
+			<texture x="0" y="1" width="1024" height="768">av\sleep_1</texture>
+		</video_wnd>
+	</item>
+</sleep_1>
+
+<sleep_2>
+	<play_each_item>1</play_each_item>
+	<global_wnd x="0" y="0" width="1024" height="768">
+		<auto_static x="0" y="0" width="1024" height="768" stretch="1">
+			<window_name>back</window_name>
+			<texture>intro\intro_back</texture>
+		</auto_static>
+	</global_wnd>
+	
+	<item type="video">
+		<sound>av\sleep_2.ogg</sound>
+		<pause_state>off</pause_state>
+		<can_be_stopped>off</can_be_stopped>
+		<function_on_stop>atmsleep.sleep_stop</function_on_stop>
+		<video_wnd x="0" y="0" width="1024" height="768" stretch="1">
+			<texture x="0" y="1" width="1024" height="768">av\sleep_2</texture>
+		</video_wnd>
+	</item>
+</sleep_2>
+
+<sleep_3>
+	<play_each_item>1</play_each_item>
+	<global_wnd x="0" y="0" width="1024" height="768">
+		<auto_static x="0" y="0" width="1024" height="768" stretch="1">
+			<window_name>back</window_name>
+			<texture>intro\intro_back</texture>
+		</auto_static>
+	</global_wnd>
+	
+	<item type="video">
+		<sound>av\sleep_3.ogg</sound>
+		<pause_state>off</pause_state>
+		<can_be_stopped>off</can_be_stopped>
+		<function_on_stop>atmsleep.sleep_stop</function_on_stop>
+		<video_wnd x="0" y="0" width="1024" height="768" stretch="1">
+			<texture x="0" y="1" width="1024" height="768">av\sleep_3</texture>
+		</video_wnd>
+	</item>
+</sleep_3>
+
+
+<dead_1>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_1</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_1</texture>
+      </video_wnd>
+    </item>
+</dead_1>
+<dead_2>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_2</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_2</texture>
+      </video_wnd>
+    </item>
+</dead_2>
+<dead_3>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_3</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_3</texture>
+      </video_wnd>
+    </item>
+</dead_3>
+<dead_4>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_4</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_4</texture>
+      </video_wnd>
+    </item>
+</dead_4>
+<dead_5>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_5</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_5</texture>
+      </video_wnd>
+    </item>
+</dead_5>
+<dead_6>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_6</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_6</texture>
+      </video_wnd>
+    </item>
+</dead_6>
+<dead_7>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_7</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_7</texture>
+      </video_wnd>
+    </item>
+</dead_7>
+<dead_8>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_8</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_8</texture>
+      </video_wnd>
+    </item>
+</dead_8>
+<dead_9>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_9</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_9</texture>
+      </video_wnd>
+    </item>
+</dead_9>
+<dead_10>
+    <global_wnd x="0" y="0" width="1024" height="768">
+      <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+        <texture>intro\intro_back</texture>
+      </auto_static>
+    </global_wnd>
+	
+	<item type="video">
+        <sound>av\dead_10</sound>
+      <delay>1</delay>
+      <pause_state>on</pause_state>
+      <video_wnd x="0" y="0" width="1024" height="768" stretch="1" alignment="c">
+        <texture x="0" y="0" width="1024" height="768">intro\dead_10</texture>
+      </video_wnd>
+    </item>
+</dead_10>
+

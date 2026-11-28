@@ -1,0 +1,11 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {+agroprom_kill} sr_idle@1 %=play_sound(wpn_shoot)%
+
+[sr_idle@1]
+on_timer = 700 | sr_idle@2 %=kill_actor%
+
+[sr_idle@2]
+

@@ -1,0 +1,9 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_actor_inside = sr_idle@1  %=tele_eff%
+
+[sr_idle@1]
+on_timer = 600 | sr_idle@0 %=teleport_actor(mar_son_actor_pos:mar_son_actor_look)%
+

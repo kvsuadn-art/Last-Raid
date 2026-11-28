@@ -1,0 +1,11 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {-quest_4_done2} sr_idle@1 %=disable_anomaly(1001) =disable_anomaly(1002) =disable_anomaly(1003)%
+on_info2 = {+quest_4_done2 -quest_4_done} sr_idle@1 %=enable_anomaly(1001) =enable_anomaly(1002) =enable_anomaly(1003)%
+on_info3 = {+quest_4_done} sr_idle@1 %=disable_anomaly(1001) =disable_anomaly(1002) =disable_anomaly(1003)%
+
+[sr_idle@1]
+on_timer = 10000| sr_idle@0
+

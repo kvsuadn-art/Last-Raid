@@ -1,0 +1,22 @@
+[logic]
+active = sleeper
+post_combat_time = 0,0
+[no_smart]
+
+[sleeper] 
+path_main = dolg_4_sleep 
+wakeable = true
+on_info = {+quest_14_done} walker@podgotovka
+combat_ignore_cond = always
+
+[walker@podgotovka]
+path_walk = dolg4_pos
+meet = no_meet
+on_info = {+quest_16_done} walker@fire
+combat_ignore_cond = always
+
+[walker@fire]
+path_walk = dolg4_pos
+path_look = dolg4_look
+meet = no_meet
+combat_ignore_cond = always

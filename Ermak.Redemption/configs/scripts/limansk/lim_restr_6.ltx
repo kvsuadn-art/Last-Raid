@@ -1,0 +1,97 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {!black_screen} sr_idle@1 %=teleport_actor(lektor_lim_look:lektor_lim_pos) =give_inited_task(storyline:quest_26:stalker)%
+
+[sr_idle@1]
+on_npc_in_zone = 121212|lim_restr_6|sr_idle@2 
+
+[sr_idle@2]
+on_info = {+quest_26_done1 +lim_mon_26} sr_idle@3
+
+[sr_idle@3]
+on_info = {+lim_mon_27 +lim_mon_28} sr_idle@4
+
+[sr_idle@4]
+on_info = {+lim_mon_29 +lim_mon_30} sr_idle@5 %+quest_26_done%
+
+[sr_idle@5]
+on_timer = 2000 | sr_idle@6 %=play_sound(news_92) =news_92%
+
+[sr_idle@6]
+on_info = {!is_playing_sound} sr_idle@7 %=play_sound(news_93) =news_93%
+
+[sr_idle@7]
+on_info = {!is_playing_sound} sr_idle@8 %=give_inited_task(storyline:quest_27:stalker)%
+
+[sr_idle@8]
+on_timer = 15000 | sr_idle@9 %+lim_mon_voln_1 =play_particle_on_path(anomaly2\teleport:mt1) =play_sound(mtele:monolith:mt1)%
+
+[sr_idle@9]
+on_timer = 15000 | sr_idle@10 %+lim_mon_voln_2 =play_particle_on_path(anomaly2\teleport:mt2) =play_sound(mtele:monolith:mt2)%
+
+[sr_idle@10]
+on_timer = 15000 | sr_idle@11 %+lim_mon_voln_3 =play_particle_on_path(anomaly2\teleport:mt3) =play_sound(mtele:monolith:mt3)%
+
+[sr_idle@11]
+on_timer = 15000 | sr_idle@12 %+lim_mon_voln_4 =play_particle_on_path(anomaly2\teleport:mt4) =play_sound(mtele:monolith:mt4)%
+
+[sr_idle@12]
+on_timer = 15000 | sr_idle@13 %+lim_mon_voln_5 =play_particle_on_path(anomaly2\teleport:mt5) =play_sound(mtele:monolith:mt5)%
+
+[sr_idle@13]
+on_timer = 15000 | sr_idle@14 %+lim_mon_voln_6 =play_particle_on_path(anomaly2\teleport:mt6) =play_sound(mtele:monolith:mt6)%
+
+[sr_idle@14]
+on_timer = 15000 | sr_idle@15 %+lim_mon_voln_7 =play_particle_on_path(anomaly2\teleport:mt7) =play_sound(mtele:monolith:mt7)%
+
+[sr_idle@15]
+on_timer = 15000 | sr_idle@16 %+lim_mon_voln_8 =play_particle_on_path(anomaly2\teleport:mt8) =play_sound(mtele:monolith:mt8)%
+
+[sr_idle@16]
+on_timer = 15000 | sr_idle@17 %+lim_mon_voln_9 =play_particle_on_path(anomaly2\teleport:mt9) =play_sound(mtele:monolith:mt9)%
+
+[sr_idle@17]
+on_timer = 15000 | sr_idle@18 %+lim_mon_voln_10 =play_particle_on_path(anomaly2\teleport:mt10) =play_sound(mtele:monolith:mt10)%
+
+[sr_idle@18]
+on_timer = 15000 | sr_idle@19 %+lim_mon_voln_11 =play_particle_on_path(anomaly2\teleport:mt11) =play_sound(mtele:monolith:mt11)%
+
+[sr_idle@19]
+on_timer = 15000 | sr_idle@20 %+lim_mon_voln_12 =play_particle_on_path(anomaly2\teleport:mt12) =play_sound(mtele:monolith:mt12)%
+
+[sr_idle@20]
+on_timer = 15000 | sr_idle@21 %+lim_mon_voln_13 =play_particle_on_path(anomaly2\teleport:mt13) =play_sound(mtele:monolith:mt13)%
+
+[sr_idle@21]
+on_timer = 15000 | sr_idle@22 %+lim_mon_voln_14 =play_particle_on_path(anomaly2\teleport:mt14) =play_sound(mtele:monolith:mt14)%
+
+[sr_idle@22]
+on_timer = 15000 | sr_idle@23 %+lim_mon_voln_15 =play_particle_on_path(anomaly2\teleport:mt15) =play_sound(mtele:monolith:mt15)%
+
+[sr_idle@23]
+on_info = {+lim_mon_voln_d_1 +lim_mon_voln_d_2 +lim_mon_voln_d_3} sr_idle@24
+
+[sr_idle@24]
+on_info = {+lim_mon_voln_d_4 +lim_mon_voln_d_5 +lim_mon_voln_d_6} sr_idle@25
+
+[sr_idle@25]
+on_info = {+lim_mon_voln_d_7 +lim_mon_voln_d_8 +lim_mon_voln_d_9} sr_idle@26
+
+[sr_idle@26]
+on_info = {+lim_mon_voln_d_10 +lim_mon_voln_d_11 +lim_mon_voln_d_12} sr_idle@27
+
+[sr_idle@27]
+on_info = {+lim_mon_voln_d_13 +lim_mon_voln_d_14 +lim_mon_voln_d_15} sr_idle@28 %+quest_27_done%
+
+[sr_idle@28]
+on_timer = 2000 | sr_idle@29 %=play_sound(news_94) =news_94%
+
+[sr_idle@29]
+on_info = {!is_playing_sound} sr_idle@30 %=run_postprocess(black)%
+
+[sr_idle@30]
+on_timer = 1000 | sr_idle@31 %=run_tutorial(outro)%
+
+[sr_idle@31]

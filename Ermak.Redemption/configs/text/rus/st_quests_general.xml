@@ -1,0 +1,1255 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+<!--
+	<string id="">
+		<text></text>
+	</string>
+-->
+
+
+	<string id="esc_dead_pda_name_1">;Сталкер у аномального поля
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="esc_dead_pda_text_1">
+		<text>Я толком обжиться не успел на этом гребанном кордоне, а у меня уже обокрали! Вчера с пацанами, хотя какие они пацаны, пидарасы они ссаные! Ладно, в общем напились мы, за встречу все такое. Я доковылял до подвала и в обнимку с ним спать лег. А с утра он пропал! У кого не спроси все твердят, что не видели ничего... Что делать ума не приложу. Оружия нет, патроном нет, медикаментов нет, продовольствия нет. Хоть вешайся иди. Делать нечего - пошел к торговцу, а он мне сказал в аномалию лесть, мол артефакт должен быть. Принесу - даст ствол и пачку патронов, аптечку, бинт и банку консервов в долг, остальное отрабатывать придется позже. Он как-то странно говорил сегодня, намного быстрее обычного, и глаза бегают как будто горячка у старого, кстати ноутбук у него куда-то пропал... Но это так, лишние мысли...</text>
+	</string>
+	<string id="esc_dead_pda_name_2">;Сталкер около минного поля
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="esc_dead_pda_text_2">
+		<text>Сенька вчера границу переходил, а сегодня проводник меня обещал провести, да не пришел к намеченному времени. Я решил, что сам смогу, я в свое время в разведке служил, помню что да как. Прорвемся, братцы! Где наша советская не пропадала!</text>
+	</string>
+	<string id="esc_dead_pda_name_3">;Военный у южного блокпоста
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="esc_dead_pda_text_3">
+		<text>Вчера от сеструхи весточку получил. Матери совсем плохо стало. Эх, вернуться бы на недельку другую, мать хоть увидеть собственными глазами. Вчерашняя смс-ка последней каплей стала, не могу больше этот проклятый край видеть. Вчера на патруле сталкера одного изловил, договорились, что он весточку передаст мол военный хочет в обратную сторону сбежать, в награду ствол свой отдам и снаряжение всё, а они мне одежду любую гражданскую. Сталкер понятное дело подумал, что это будет засада легавая, но я ему смски показал, фотки...Вроде поверил, будем надеяться на лучшее. Или так или с ума здесь сойду.</text>
+	</string>
+	<string id="esc_dead_pda_name_4">;Сталкер у туннеля на болота
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="esc_dead_pda_text_4">
+		<text>Ну вот и последний рывок остался. Скоро дома буду. Давненько я на Кордоне не был, год по Зоне шастал. Хватило мне приключений на всю оставшуюся жизнь... Надо только Митяя дождаться, он уже скоро здесь будет, главное чтоб целым через Свалку прошел.</text>
+	</string>
+	<string id="esc_dead_pda_name_5">;Сталкер у костра по дороге на болота
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="esc_dead_pda_text_5">
+		<text>Вчера ночью перестрелка в деревне была. Я поначалу хотел вмешаться, а потом думаю: их же там много, с десяток парней, да и главный тоже на месте. Вообщем напрягся, но остался сидеть. Когда стрельба утихла, я решил потихоньку пойти посмотреть кого пацаны убили. Я с пригорка смотрю, а там монолитовец шастает, а кругом мертвые тела пацанов валяются. Я сначала прицелился, чтоб вальнуть ублюдка, а потом подумал что излишне я из себя рембо строю, он же явно там не один. Пока тут посижу...</text>
+	</string>
+	
+	
+	<string id="mar_dead_pda_name_1">;сталкер
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="mar_dead_pda_text_1">
+		<text>Чертова шпана бандитская! Посреди ночи напали, даже немцы до утра ждали! Двоих наших положили, я еле ноги унес, смысла сопротивляться не было совсем, я до конца и не понял с какой позиции они огонь вели. Поздно я заметил, что пуля-дура спину поцарапала, впервые такую рану получил, даже не знаю как перевязаться. Футболка вся в крови, надо как-то доковылять до ближайшего лагеря...</text>
+	</string>
+	<string id="mar_dead_pda_name_2">;бандит
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="mar_dead_pda_text_2">
+		<text>Заноза, собака сутулая полюбому от нас хабар прячет. Либо я что-то неправильно считаю... Ну, мля, не математик конечно, но и не дурак я! Сегодня спать не буду, прослежу за ним.</text>
+	</string>
+	<string id="mar_dead_pda_name_3">;ученый
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="mar_dead_pda_text_3">
+		<text>Зря я в эту сторону побежал, надо было в плен сдаваться, врядли они бы меня убили, я бы руки поднял, пистолет выбросил, посидел бы пару дней, меня бы выкупили. Они ведь тоже люди, не звери, с ними можно договориться.</text>
+	</string>
+	
+	
+	<string id="agr_dead_pda_name_1">;долговец
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="agr_dead_pda_text_1">
+		<text>В последнее время все больше разочаровываюсь я в своем "призвании". Я в "Долг" пришел, потому что действительно считал - это своим долгом, долгом перед отечеством, перед планетой всей! Ну не может эта гадина по планете расходиться, надо её в зародыше, в зародыше гниду вытравить! Хотя, какой тут уже зародыш, тварина та еще... Это усталость просто, правильно все было, свой долг я отчасти выполнил, ну я же не железный! Мне надо отдохнуть недельку другую, а потом вернусь к пацанам... Поймут я думаю...</text>
+	</string>
+	<string id="agr_dead_pda_name_2">;свободовец
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="agr_dead_pda_text_2">
+		<text>Свобода свободой, а шкуру я рискую свою скоро попортить с такими аказиями. Надо мне валить, и валить в темпе. Иначе накроется моя вольница медной...</text>
+	</string>
+	<string id="agr_dead_pda_name_3">;сталкер
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="agr_dead_pda_text_3">
+		<text>Вчера сон приснился странный. Федька приснился, друган детства. Я его лет 5 не видел, уже и не помню как он выглядит, но точно говорю, он это был! Мы о чем то разговаривали долго, но ничего из разговора не помню. Единственное что запомнил, так это фразу последнюю, мол вставай, вещи собирай и беги, беги не оглядывайся, если повернешься, со мной встретишься. Я его запомнил только потому, что как проснулся сразу в блокнот записал. И что он мне этим сказать-то хотел?...</text>
+	</string>
+	<string id="agr_dead_pda_name_4">;монолитовец
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="agr_dead_pda_text_4">
+		<text>Неверные окопались на базе. Старший брат сказал мне наблюдать за ними и подробно обо всём докладывать. Мне противно даже думать о неверных, а я вынужден за ними постоянно спотреть. Я хочу побежать на них прямо сейчас, рвать их на куски, расстреливать, бить-бить подонков, чтобы другим не повадно было. Но ничего, время каждого неверное наступит. Рано. Или. Поздно.</text>
+	</string>
+	<string id="agr_dead_pda_name_5">;бандит
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="agr_dead_pda_text_5">
+		<text>Занесла меня нелегкая в края агропромовские... И о чем моя голова дырявая только думала. Я то думал тут нормальные места, хабариком сталкерским поживиться, а тут бойня какая-то. С собой дуриков еще этих взял. Господи, за что ты послал мне этих идиотов. Биба и Боба, блин. Либо их пуля сталкерская тут догонит, либо я пристрелю от злости. Живыми они на базу не вернуться. Да и я похоже тоже...</text>
+	</string>
+	
+	
+	<string id="yan_dead_pda_name_1">;ученый
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="yan_dead_pda_text_1">
+		<text>Мои надежды на легкую командировку не увенчались успехом. Надежда - это то, что должно умереть в человеке первым, как только он ступает на эту проклятую землю. Здесь ничего не идет по плану. Ни-че-го. Мне обещали, что я не задержусь здесь дольше 4-х недель. Идёт уже 3 месяц. Отговорки на отговорках. То вертолеты у них заняты, то финансирования нет, но поломка какая-то. Сил моих нет этого терпеть. Правильно мне мать говорила: хуйня сына это твоя наука, умные в нашей стране не в почете...</text>
+	</string>
+	<string id="yan_dead_pda_name_2">;долговец
+		<text>КПК мертвеца</text>
+	</string>
+	<string id="yan_dead_pda_text_2">
+		<text>В последнее время зомбированные особенно сильно активизировались. Такое ощущение, что излучатель в лаборатории снова включили, однако это невозможно...Я надеюсь...</text>
+	</string>
+	
+		
+
+
+
+
+
+	<string id="yan_st_sakharov_name">
+		<text>Профессор Сахаров</text>
+	</string>
+
+	<string id="quest_item_21_name">
+		<text>Артефакт "Вспышка" для работы преобразователя</text>
+	</string>
+	<string id="quest_item_22_name">
+		<text>Сканер с заперами пси-поля</text>
+	</string>
+
+	<string id="mar_scien_pda2_name">
+		<text>КПК профессора Обломова</text>
+	</string>
+	<string id="mar_scien_pda2_text">
+		<text>Меня держат в подвале уже почти неделю. Кормят плохо, здесь сыро и холодно. Я слегка простыл, возможно поднимается температура. Принесли какой-то КПК, требуют его разблокировать. На мои слова, что я не программист, а научный сотрудник по изучению преобразования живых существ под воздействием аномальной среды, отвечают криками с нецензурной бранью. Угрожают бросить в аномалию, если не смогу разблокировать КПК. Я постарался подобрать пароль, но тщетно. Моего ассистента они убили при нападении, надежды на спасение уже нет. Если найдете мой КПК, прошу передать его профессору Сахарову. У меня в секретной кармане есть сильное обезболивающее, на случай непредвиденной ситуации. Это моя последняя ночь. 4 ампулы обезболивающего и боль уйдет навсегда...</text>
+	</string>
+
+
+	<string id="mar_cerkov_glav_name">
+		<text>Вознесенский</text>
+	</string>
+	<string id="mar_scien_name">
+		<text>Профессор Обломов</text>
+	</string>
+	<string id="agr_dolg_glav_name">
+		<text>Леопольд</text>
+	</string>
+	<string id="lektor_name">
+		<text>Лектор</text>
+	</string>
+
+
+	<string id="news_add_1_name">
+		<text>Ермак:</text>
+	</string>
+	<string id="news_add_1_text">
+		<text>Мира, а что у тебя с голосом?</text>
+	</string>
+	<string id="news_add_2_name">
+		<text>Мира:</text>
+	</string>
+	<string id="news_add_2_text">
+		<text>Думаешь сиденье в бункере здоровья прибавляет?</text>
+	</string>
+	<string id="news_add_3_name">
+		<text>Ермак:</text>
+	</string>
+	<string id="news_add_3_text">
+		<text>Это все из-за недостатка физической активности. Сейчас до Янтаря прогуляемся - выздоровеешь, наверное…</text>
+	</string>
+
+	<string id="mina_name">
+		<text>Противопехотная мина</text>
+	</string>
+
+	<string id="news_1_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_1_text">
+		<text>Ермашечка, Ермашка.</text>
+	</string>
+	<string id="news_2_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_2_text">
+		<text>Боже-е-е-е, голова как через мясорубку…</text>
+	</string>
+	<string id="news_3_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_3_text">
+		<text>Говорить можешь - уже хорошо</text>
+	</string>
+	<string id="news_4_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_4_text">
+		<text>Где это я? Место знакомое...</text>
+	</string>
+	<string id="news_5_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_5_text">
+		<text>Бункер Сидоровича не узнаешь? Может тебя ещё раз шокером херакнуть?</text>
+	</string>
+	<string id="news_6_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_6_text">
+		<text>Давай без этого…</text>
+	</string>
+	<string id="news_7_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_7_text">
+		<text>Ермашка, ты хоть помнишь как здесь оказался?</text>
+	</string>
+	<string id="news_8_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_8_text">
+		<text>Я вроде на базе какой-то был... На складах точно. Бабки свои нашел, а потом... Не помню, в тумане всё…</text>
+	</string>
+	<string id="news_9_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_9_text">
+		<text>Ясно всё с тобой. Память напрочь отбило пока ты фанатиком был...</text>
+	</string>
+	<string id="news_10_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_10_text">
+		<text>Кем, кем был?</text>
+	</string>
+	<string id="news_11_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_11_text">
+		<text>Благодаря тебе и Лектору фанатики смогли вновь включить Выжигатель, а потом с помощью усилителей увеличить радиус его действия В результате половина Зоны уже захвачена, а вчера ты перерезал весь Кордон. Удивительно как ты вообще добрался до меня живым.</text>
+	</string>
+	<string id="news_12_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_12_text">
+		<text>Я.. Я..</text>
+	</string>
+	<string id="news_13_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_13_text">
+		<text>Ты, Ермак, ты!</text>
+	</string>
+	<string id="news_14_name">
+		<text>Нэрил:</text>
+		</string>
+	<string id="news_14_text">
+		<text>Братья мои, неверные пали! Продвигайтесь на юг. Нужно взять под контроль блокпост и деревню!</text>
+	</string>
+	<string id="news_15_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_15_text">
+		<text>Кажется у нас гости...</text>
+	</string>
+	<string id="news_16_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_16_text">
+		<text>Оставайся здесь, я разберусь.</text>
+	</string>
+	<string id="news_17_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_17_text">
+		<text>Нужно подготовиться к обороне. Осмотрю-ка деревню…</text>
+	</string>
+	<string id="news_18_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_18_text">
+		<text>Ну и бойня тут была... Извините, братцы, это вам уже не понадобится.</text>
+	</string>
+	<string id="news_19_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_19_text">
+		<text>Я тут у Сидоровича нашла информацию о минах. Они должны быть в подвале…</text>
+	</string>
+	<string id="news_20_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_20_text">
+		<text>В каком из них интересно...</text>
+	</string>
+	<string id="news_21_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_21_text">
+		<text>Нельзя уходить далеко…</text>
+	</string>
+	<string id="news_22_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_22_text">
+		<text>Я же не могу ее бросить…</text>
+	</string>
+	<string id="news_23_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_23_text">
+		<text>Пора разбросать подарочки</text>
+	</string>
+	<string id="news_24_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_24_text">
+		<text>Нужно занять позицию поудобнее</text>
+	</string>
+	<string id="news_25_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_25_text">
+		<text>Я связалась с Лектором, он будет ждать нас на Янтаре. Нужно разобраться как остановить фанатиков.</text>
+	</string>
+	<string id="news_26_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_26_text">
+		<text>Или мы можем спокойно под ручку пойти в сторону блокпоста и...</text>
+	</string>
+	<string id="news_27_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_27_text">
+		<text>Ермак!</text>
+	</string>
+	<string id="news_28_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_28_text">
+		<text>Хотя денег обещанных за дело теперь нет... Действительно, что теперь на большой земле делать.</text>
+	</string>
+	<string id="news_29_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_29_text">
+		<text>Пройти через Свалку мы не сможем, поэтому придется идти через Болота.</text>
+	</string>
+	<string id="news_30_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_30_text">
+		<text>А карта топей у тебя хотя бы есть?</text>
+	</string>
+	<string id="news_31_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_31_text">
+		<text>Ну в сторону болот мы пройдем без проблем, там туннель есть вполне безопасный, но вот о северных тропах на Агропром придется спрашивать у местных.</text>
+	</string>
+	<string id="news_32_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_32_text">
+		<text>Замечательно, перспективы просто радужные…</text>
+	</string>
+	<string id="news_33_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_33_text">
+		<text>После последнего выброса сильно изменились тропы, поэтому нужно найти проводника.</text>
+	</string>
+	<string id="news_34_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_34_text">
+		<text>Есть мысли, где его искать?</text>
+	</string>
+	<string id="news_35_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_35_text">
+		<text>Пару мест на примете у меня есть.</text>
+	</string>
+	<string id="news_36_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_36_text">
+		<text>Привет, болотным тварям. Вижу дела у вас идут так себе...</text>
+	</string>
+	<string id="news_37_name">
+		<text>Сталкер:</text>
+		</string>
+	<string id="news_37_text">
+		<text>И не говори, кругом шпана бандитская...</text>
+	</string>
+	<string id="news_38_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_38_text">
+		<text>Соболезную... Мы тут на Агропром направляемся, есть у вас сталкер, которые знакомы с северными тропами?</text>
+	</string>
+	<string id="news_39_name">
+		<text>Сталкер:</text>
+		</string>
+	<string id="news_39_text">
+		<text>Был... Вчера во время перестрелки его убили. Еще и рюкзак сумели его украсть, а там КПК был со всеми данными.</text>
+	</string>
+	<string id="news_40_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_40_text">
+		<text>Ясно, ну бывайте.</text>
+	</string>
+	<string id="news_41_name">
+		<text>Ермак:</text>
+	</string>
+	<string id="news_41_text">
+		<text>Можешь вставать, шухер закончился.</text>
+	</string>
+	<string id="news_42_name">
+		<text>Сталкер:</text>
+		</string>
+	<string id="news_42_text">
+		<text>Брат, спасибо тебе. Эти твари меня в заложники взяли, я у Сидора на побегушках, вот они с него бабки и требовали, а он уже неделю не отвечает. Думаю если бы не вы, они бы меня на днях грохнули просто.</text>
+	</string>
+	<string id="news_43_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_43_text">
+		<text>Ты про тропки на север не знаешь ничего? Нам на Агропром нужно срочно.</text>
+	</string>
+	<string id="news_44_name">
+		<text>Сталкер:</text>
+		</string>
+	<string id="news_44_text">
+		<text>Прости брат, не знаю. Сам бы рад такую информацию получить. Хотя стоп, я тут вспомнил кое что: бандиты, что-то про КПК проводника говорили. Мол не могут включить его. А пару часов назад они ушли куда-то. Тут недалеко еще одна их база есть, к западу отсюда.</text>
+	</string>
+	<string id="news_45_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_45_text">
+		<text>Ясно, спасибо за информацию.</text>
+	</string>
+	<string id="news_46_name">
+		<text>КПК Вознесенского:</text>
+		</string>
+	<string id="news_46_text">
+		<text>Суд божий грянет скоро! Мы должны покается за грехи своя, детей своя, друзей своя, родителей своя. Все мы заплатим по долгам перед всевышним. Кара грянет скоро. Молот весит на волоске над головами нашими. Грянет гром небесный и упадут небеса на неверных и лишь покаявшееся спасутся, ибо на то воля твоя...</text>
+	</string>
+	<string id="news_47_name">
+		<text>КПК профессора Обломова и КПК сталкера-проводника:</text>
+		</string>
+	<string id="news_47_text">
+		<text>Меня держат в подвале уже почти неделю. Кормят плохо, здесь сыро и холодно. Я слегка простыл, возможно поднимается температура. Принесли какой-то КПК, требуют его разблокировать. На мои слова, что я не программист, а научный сотрудник по изучению преобразования живых существ под воздействием аномальной среды, отвечают криками с нецензурной бранью. Угрожают бросить в аномалию, если не смогу разблокировать КПК. Я постарался подобрать пароль, но тщетно. Моего ассистента они убили при нападении, надежды на спасение уже нет. Если найдете мой КПК, прошу передать его профессору Сахарову. У меня в секретной кармане есть сильное обезболивающее, на случай непредвиденной ситуации. Это моя последняя ночь. 4 ампулы обезболивающего и боль уйдет навсегда...</text>
+	</string>
+	<string id="news_48_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_48_text">
+		<text>Мира, держи КПК проводника. Сможешь разблокировать?</text>
+	</string>
+	<string id="news_49_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_49_text">
+		<text>Конечно, смогу. Но мне понадобится некоторое время.</text>
+	</string>
+	<string id="news_50_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_50_text">
+		<text>Отлично, я ненадолго прилягу...</text>
+	</string>
+	<string id="news_51_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_51_text">
+		<text>Где это я?</text>
+	</string>
+	<string id="news_52_name">
+		<text>Неизвестный:</text>
+	</string>
+	<string id="news_52_text">
+		<text>Я ждал тебя Ермак.</text>
+	</string>
+	<string id="news_53_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_53_text">
+		<text>Ты тот мутный чувак, что меня вечно преследовал. Теперь будешь и во снах мне снится? </text>
+	</string>
+	<string id="news_54_name">
+		<text>Неизвестный:</text>
+		</string>
+	<string id="news_54_text">
+		<text>Больше нет. Это последний раз как ты меня видишь. Прошу выслушай меня внимательно.</text>
+	</string>
+	<string id="news_55_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_55_text">
+		<text>Я весь во внимание.</text>
+	</string>
+	<string id="news_56_name">
+		<text>Неизвестный:</text>
+		</string>
+	<string id="news_56_text">
+		<text>Вашу группу обманывали с самого начала. Коды доступа, которые ты собирал В Припяти не были нужны для включения Выжигателя. Они были нужны для активации программы "Комплементация".</text>
+	</string>
+	<string id="news_57_name"> 
+		<text>Ермак:</text>
+		</string>
+	<string id="news_57_text">
+		<text>Какой еще программы?</text>
+	</string>
+	<string id="news_58_name">
+		<text>Неизвестный:</text>
+		</string>
+	<string id="news_58_text">
+		<text>Не перебивай. “Комплементация” - это один из проектов группы “О-сознание”. Его изначально курировал профессор Клаузворкер. Целью проекта было разработать механизм объединения человечества в единый разум. На первом этапе происходит подчинение всех людей с помощью пси-излучателей и деление их на две группы: кураторы и исполнители. Кураторы управляют группами исполнителей, ты мог это видеть на примере бывших членов “Монолита”. Так называемый “Выжигатель мозгов” - это сильно урезанный в функциональности прототип. Когда людей в подчинение становится достаточное колличество, начинается второй этап, тогда людей будет уже не спасти… Тогда проект свернули, из-за политических взглядов других участников. Да и сам профессор разочаровался в своём проекте…</text>
+	</string>
+	<string id="news_59_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_59_text">
+		<text>Откуда тебе это всё известно?</text>
+	</string>
+	<string id="news_60_name">
+		<text>Неизвестный:</text>
+		</string>
+	<string id="news_60_text">
+		<text>Видел собственными глазами…</text>
+	</string>
+	<string id="news_61_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_61_text">
+		<text>Полный дурдом…</text>
+	</string>
+	<string id="news_62_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_62_text">
+		<text>Ты в порядке?</text>
+	</string>
+	<string id="news_63_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_63_text">
+		<text>Относительно. Смогла расшифровать КПК?</text>
+	</string>
+	<string id="news_64_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_64_text">
+		<text>Да, можем двигаться.</text>
+	</string>
+	<string id="news_65_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_65_text">
+		<text>Всем выжившим срочно двигаться к восточному комплексу! Цвет вашей формы нас не интересует, главное что вы не фанатик. Всех трезвомыслящих рады видеть у нас.</text>
+	</string>
+	<string id="news_66_name">
+		<text>Сталкеры:</text>
+		</string>
+	<string id="news_66_text">
+		<text>Вот это цыпочка…</text>
+	</string>
+	<string id="news_67_name">
+		<text>Сталкеры:</text>
+		</string>
+	<string id="news_67_text">
+		<text>Мужики, смотрите - женщина.</text>
+	</string>
+	<string id="news_68_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_68_text">
+		<text>Новенькие, если есть вопросы, то я на третьем этаже.</text>
+	</string>
+	<string id="news_69_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_69_text">
+		<text>Здравствуй, наемник.</text>
+	</string>
+	<string id="news_70_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_70_text">
+		<text>И тебе не хворать. Расскажешь, что здесь происходит?</text>
+	</string>
+	<string id="news_71_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_71_text"> 
+		<text>Происходит тут геноцид здравомыслящих людей. Свобода с вольными сталкерами отступили на Агропром, когда к ним двинулись толпы фанатиков. Попросили у нас убежища. Пару часов назад был бой у центрального комплекса, мы проиграли. Свобода со сталкерами собираются отступать на Болота. Не долго нам осталось.</text>
+	</string>
+	<string id="news_72_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_72_text">
+		<text>Нам нужно попасть на Янтарь к профессору Сахарову. Мы знаем как это можно остановить.</text>
+	</string>
+	<string id="news_73_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_73_text">
+		<text>Вы не сможе  те туда попасть. Север Агропрома у них на мушке. На крыше центрального комплекса куча снайперов.</text>
+	</string>
+	<string id="news_74_name">
+		<text>Мира:</text>
+		</string>
+	<string id="news_74_text">
+		<text>Неужели нет никаких вариантов?</text>
+	</string>
+	<string id="news_75_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_75_text">
+		<text>Ну разве что один: я со своими бойцами отвлечем на себя фанатиков, а вы по левому берегу озера попытаетесь быстро прошмыгнуть.</text>
+	</string>
+	<string id="news_76_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_76_text">
+		<text>Было бы замечательно.</text>
+	</string>
+	<string id="news_77_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_77_text">
+		<text>Тогда идите к северному выходу из комплекса и ждите мою команду.</text>
+	</string>
+	<string id="news_78_name">
+		<text>Леопольд:</text>
+		</string>
+	<string id="news_78_text">
+		<text>Наемник, вперёд!</text>
+	</string>
+	<string id="news_79_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_79_text">
+		<text>Привет, Ермак. Как добрались?</text>
+	</string>
+	<string id="news_80_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_80_text">
+		<text>Не без приключений…</text>
+	</string>
+	<string id="news_81_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_81_text">
+		<text>Пойдём внутрь, Профессор нас ждёт.</text>
+	</string>
+	<string id="news_82_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_82_text">
+		<text>Здравствуйте, Профессор.</text>
+	</string>
+	<string id="news_83_name">
+		<text>Сахаров:</text>
+		</string>
+	<string id="news_83_text">
+		<text>Приветствую вас господа. Обойдемся без лишних слов, времени у нас осталось немного. У меня есть идея как отключить пси-установки. Мы используем план, который был запасным на случай, если Стрелку не удалось бы отключить Выжигатель мозгов. Концепция довольно простая - электромагнитный импульс высокой чистоты. Аппаратуру я уже собрал, но необходимы несколько компонентов: артефакт “Вспышка” для работы преобразователя и замеры пси-фона, которые нужны для корректной работы пси-шлемов, которые я вам выдам. Мои ассистенты всё подготовили, но они попали под волны зомбированных, и спрятались где-то на территории завода. Чтобы увеличить действие преобразователя необходима крупная антенна…</text>
+	</string>
+	<string id="news_84_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_84_text">
+		<text>Ближайшая в Лиманске…</text>
+	</string>
+	<string id="news_85_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_85_text">
+		<text>Ближайшая? Да туда топать не перетопать!</text>
+	</string>
+	<string id="news_86_name">
+		<text>Сахаров:</text>
+		</string>
+	<string id="news_86_text">
+		<text>Я сожалею, но варианта лучше у нас нет. Также имейте ввида, что после включения преобразователя - вся электроника придет в негодность.</text>
+	</string>
+	<string id="news_87_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_87_text">
+		<text>Ермак, сделаем?</text>
+	</string>
+	<string id="news_88_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_88_text">
+		<text>Сделаем… Перспективы просто радужные…</text>
+	</string>
+	<string id="news_89_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_89_text">
+		<text>Профессор, Мира останется с вами и двое моих бойцов, одного мы берём с собой.</text>
+	</string>
+	<string id="news_90_name">
+		<text>Сахаров:</text>
+		</string>
+	<string id="news_90_text">
+		<text>Удачи вам, друзья!</text>
+	</string>
+	<string id="news_91_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_91_text">
+		<text>К черту, профессор, к черту…</text>
+	</string>
+	<string id="news_92_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_92_text">
+		<text>Ермак, я установлю устройство. Прикрой меня!</text>
+	</string>
+	<string id="news_93_name">
+		<text>Ермак:</text>
+		</string>
+	<string id="news_93_text">
+		<text>Есть, май команданте!</text>
+	</string>
+	<string id="news_94_name">
+		<text>Лектор:</text>
+		</string>
+	<string id="news_94_text">
+		<text>Запускаю!</text>
+		</string>
+
+
+
+	<string id="av_credit_base_1">
+		<text>Большая благодарность участвовавшим в разработке:</text>
+	</string>
+	<string id="av_credit_1">
+		<text>AlexSnusmumrik</text>
+	</string>
+	<string id="av_credit_2">
+		<text>Голос Нэрила, сталкеров и Призрака\n vk.com/anarchy_sind \n Ссылка в папке с модом</text>
+	</string>
+	<string id="av_credit_3">
+		<text>slesar6razriada(Слесарь 6 разряда)</text>
+	</string>
+	<string id="av_credit_4">
+		<text>Голос Ермака\n www.youtube.com/user/Dominik4810 \n vk.com/slesar6razriada \n Ссылка в папке с модом</text>
+	</string>
+	<string id="av_credit_5">
+		<text>Александр Рокнрольщик</text>
+	</string>
+	<string id="av_credit_6">
+		<text>Голос Долговца и Лектора\n www.youtube.com/LinkMADHOUZ \n vk.com/rocknroll_shik \n Ссылка в папке с модом</text>
+	</string>
+	<string id="av_credit_7">
+		<text>Сталкерша</text>
+	</string>
+	<string id="av_credit_8">
+		<text>Голос Миры\n www.youtube.com/@user-nj2sf6zw9n \n vk.com/club162447226 \n Ссылка в папке с модом</text>
+	</string>
+	<string id="av_credit_9">
+		<text>Geogre_Marshall</text>
+	</string>
+	<string id="av_credit_10">
+		<text>Голос профессора Сахарова\n https://ap-pro.ru/profile/15988-george_marshall/ \n Ссылка в папке с модом</text>
+	</string>
+	<string id="av_credit_11">
+		<text>Огромнейшее спасибо:</text>
+	</string>
+	<string id="av_credit_12">
+		<text>Всем кто писал отзывы, записывал ролики и проходил мои моды на стримах. Без вас всего этого бы не было!\n</text>
+	</string>
+	<string id="prizrak_name">
+		<text>Неизвестный</text>
+	</string>
+
+
+
+
+
+
+
+
+
+
+
+	<string id="quest_1">
+		<text>Подготовится к обороне</text>
+		</string>
+	<string id="tquest_1">
+		<text>Натворил я делов... Так, надо собраться. Если я всех перебил, то в деревне должны остаться пушки, патроны и другое барахло.</text>
+		</string>
+	<string id="quest_2">
+		<text>Найти мины</text>
+		</string>
+	<string id="tquest_2">
+		<text>Мира сказала, что в одном из подвалов есть мины...</text>
+		</string>
+	<string id="quest_3">
+		<text>Установить мины</text>
+		</string>
+	<string id="tquest_3">
+		<text>Пора разбросать подарочки!</text>
+		</string>
+	<string id="quest_4">
+		<text>Занять оборонительную позицию</text>
+		</string>
+	<string id="tquest_4">
+		<text>Пока бегал по деревне присмотрел хорошую позицию для стрельбы.</text>
+		</string>
+	<string id="quest_5">
+		<text>Отбить атаку</text>
+		</string>
+	<string id="tquest_5">
+		<text>Кордон я ведь перебил. С кучней фанатиков не справлюсь?!</text>
+		</string>
+	<string id="quest_6">
+		<text>Поговорить с Мирой</text>
+		</string>
+	<string id="tquest_6">
+		<text>Нужно обсудить с Мирой, что делать дальше.</text>
+		</string>
+	<string id="quest_7">
+		<text>Идти на Болота</text>
+		</string>
+	<string id="tquest_7">
+		<text>Нам нужно на Янтарь, через Свалку мы не пройдём естественно, там куча фанатиков. Поэтому пойдём в обход черещ топи, оттуда на Агропром, а с него и на Янтарь можно выйти.</text>
+		</string>
+	<string id="quest_8">
+		<text>Осмотреть Рыбацкий хутор</text>
+		</string>
+	<string id="tquest_8">
+		<text>Возможно проводника или какую либо информацию о тропах на Агропром можно будет найти тут.</text>
+		</string>
+	<string id="quest_9">
+		<text>Осмотреть Механизированный двор</text>
+		</string>
+	<string id="tquest_9">
+		<text>Возможно проводника или какую либо информацию о тропах на Агропром можно будет найти тут.</text>
+		</string>
+	<string id="quest_10">
+		<text>Осмотреть Церковь</text>
+		</string>
+	<string id="tquest_10">
+		<text>Возможно проводника или какую либо информацию о тропах на Агропром можно будет найти тут.</text>
+		</string>
+	<string id="quest_11">
+		<text>Осмотреть Развалины хутора</text>
+		</string>
+	<string id="tquest_11">
+		<text>Возможно проводника или какую либо информацию о тропах на Агропром можно будет найти тут.</text>
+		</string>
+	<string id="quest_12">
+		<text>Отдохнуть</text>
+		</string>
+	<string id="tquest_12">
+		<text>Подустал я после гребанных болот. Пока Мира ковыряется в КПК ученого, я могу слегка передохнуть.</text>
+		</string>
+	<string id="quest_13">
+		<text>Отправится на Агропром</text>
+		</string>
+	<string id="tquest_13">
+		<text>Информацию о тропах нарыли, пора на Агропром.</text>
+		</string>
+	<string id="quest_14">
+		<text>Найти командира базы</text>
+		</string>
+	<string id="tquest_14">
+		<text>Интересно, что здесь происходит. Надо поговорить с командиром базы, возможно ситуация станет более понятной.</text>
+		</string>
+	<string id="quest_15">
+		<text>Занять позицию</text>
+		</string>
+	<string id="tquest_15">
+		<text>Долговцы согласились нас прикрыть. Надо занять позицию и ждать команды.</text>
+		</string>
+	<string id="quest_16">
+		<text>Дождаться сигнала командира</text>
+		</string>
+	<string id="tquest_16">
+		<text>Ждем и не рыпаемся.</text>
+		</string>
+	<string id="quest_17">
+		<text>Добежать до тропы на Янтарь</text>
+		</string>
+	<string id="tquest_17">
+		<text>Бегом на Янтарь!</text>
+		</string>
+	<string id="quest_18">
+		<text>Защитить бункер</text>
+		</string>
+	<string id="tquest_18">
+		<text>Чёрт! Надо отбить атаку фанатиков и зомбей на бункер ученых.</text>
+		</string>
+	<string id="quest_19">
+		<text>Поговорить с Лектором</text>
+		</string>
+	<string id="tquest_19">
+		<text>Надо поговорить с Лектором.</text>
+		</string>
+	<string id="quest_20">
+		<text>Поговорить с Сахаровым</text>
+		</string>
+	<string id="tquest_20">
+		<text>Послушаем, что нам Профессор скажет.</text>
+		</string>
+	<string id="quest_21">
+		<text>Найти ассистента с артефактом</text>
+		</string>
+	<string id="tquest_21">
+		<text>Надо найти ассистента Профессора, у него должен быть артефакт для питания преобразователя.</text>
+		</string>
+	<string id="quest_22">
+		<text>Найти ассистента с данными</text>
+		</string>
+	<string id="tquest_22">
+		<text>Надо найти ассистента Профессора, у него должны быть данные для наших пси-шлемов.</text>
+		</string>
+	<string id="quest_23">
+		<text>Идти в Рыжий лес</text>
+		</string>
+	<string id="tquest_23">
+		<text>Пора отправляться в Рыжий лес, нам есть мост ведущий в проклятый город - Лиманск.</text>
+		</string>
+	<string id="quest_24">
+		<text>Помочь Долгу отбить атаку фанатиков</text>
+		</string>
+	<string id="tquest_24">
+		<text>Опять фанатику гребанные нам мешают. Не представляю, что будет в Лиманске.</text>
+		</string>
+	<string id="quest_25">
+		<text>Идти в Лиманск</text>
+		</string>
+	<string id="tquest_25">
+		<text>Путь чист, пора в Лиманск.</text>
+		</string>
+	<string id="quest_26">
+		<text>Добраться до антенн</text>
+		</string>
+	<string id="tquest_26">
+		<text>Мы на финишной прямой, еще немного и это закончиться.</text>
+		</string>
+	<string id="quest_27">
+		<text>Прикрыть Лектора</text>
+		</string>
+	<string id="tquest_27">
+		<text>Надо прикрыть Лектора, пока он возиться с установкой.</text>
+		</string>
+		
+		
+		
+	<string id="st_actor_name">
+		<text>Ермак</text>
+	</string>
+	<string id="der_stalker_1">
+		<text>Харчевников</text>
+	</string>
+	<string id="der_stalker_2">
+		<text>Наиль</text>
+	</string>
+	<string id="der_stalker_3">
+		<text>Галкин</text>
+	</string>
+	<string id="der_stalker_4">
+		<text>Айрат</text>
+	</string>
+	<string id="der_stalker_5">
+		<text>Тимур</text>
+	</string>
+	<string id="der_stalker_6">
+		<text>Холланд</text>
+	</string>
+	<string id="der_stalker_7">
+		<text>Рифат</text>
+	</string>
+	<string id="der_stalker_8">
+		<text>Ленар</text>
+	</string>
+	<string id="der_stalker_9">
+		<text>Рамиль</text>
+	</string>
+	<string id="der_stalker_10">
+		<text>Корбут</text>
+	</string>
+
+	<string id="ug_military_1">
+		<text>Карин Сычёв</text>
+	</string>
+	<string id="ug_military_2">
+		<text>Николай Собольков</text>
+	</string>
+	<string id="ug_military_3">
+		<text>Вася Мальцев</text>
+	</string>
+	<string id="ug_military_4">
+		<text>Артем Лебединский</text>
+	</string>
+	<string id="ug_military_5">
+		<text>Дмитрий Гондон</text>
+	</string>
+	<string id="ug_military_6">
+		<text>Сёма Бандеренко</text>
+	</string>
+	<string id="ug_military_7">
+		<text>Апольф Гульфик</text>
+	</string>
+	<string id="ug_military_8">
+		<text>Иосиф Сралин</text>
+	</string>
+	<string id="ug_military_9">
+		<text>Саша Невзоренко</text>
+	</string>
+	<string id="ug_military_10">
+		<text>Сержант Пынев</text>
+	</string>
+
+
+	<string id="mira_name">
+		<text>Мира</text>
+	</string>
+
+
+	<string id="tv">
+		<text>Телевизор</text>
+	</string>
+	<string id="repair_outfit_name">
+		<text>Ремонтный набор для костюма</text>
+	</string>
+	<string id="repair_outfit_text">
+		<text>Очень популярный у сталкеров набор для самостоятельного ремонта брони. В комплекте имеются запасные плиты для бронежилета, заплатки из прочной ткани и швейный набор. После нескольких таких ремонтов можно успешно затеряться в толпе бомжей.</text>
+	</string>
+	<string id="repair_wpn_name">
+		<text>Ремонтный набор</text>
+	</string>
+	<string id="repair_wpn_text">
+		<text>Всё необходимое для чистки и ремонта оружия. [Используйте, чтобы отремонтировать основное и дополнительное оружие]</text>
+	</string>
+		<string id="st_sleepingbag">
+		<text>Спальный мешок</text>
+	</string>
+	<string id="cancel_text">
+		<text>Выйти</text>
+	</string>
+	<string id="sleep_text">
+		<text>Спать</text>
+	</string>
+	<string id="shron_name">
+		<text>Схрон</text>
+	</string>
+	<string id="st_found_new_treasure">
+		<text>Найдена информация:</text>
+	</string>
+	<string id="shron_desc">
+		<text>Я нашел координаты схрона в кпк мертвого сталкера. Надеюсь там будет, чем поживиться.</text>
+	</string>
+	<string id="pda_add_name">
+		<text>КПК</text>
+	</string>
+
+
+	<string id="hide_from_surge_name">
+		<text>Спрятаться от выброса</text>
+	</string>
+	<string id="hide_from_surge_name2">
+		<text>Дождаться окончания выброса</text>
+	</string>
+	<string id="hide_from_surge_text">
+		<text>Бежать к ближайшему укрытию и спрятаться от выброса</text>
+	</string>
+	<string id="hide_from_surge_text1">
+		<text>Внимание! Все в укрытия! Приближается выброс! Повторяю, приближается выброс! Ориентировочное время до выброса:</text>
+	</string>
+	<string id="hide_from_surge_text2">
+		<text>секунд.</text>
+	</string>
+	<string id="sim_bring_item">
+		<text>Принести предметы.</text>
+	</string>
+	<string id="sim_bring_item_text">
+		<text>Отнести собранные предметы командиру группировки</text>
+	</string>
+	<string id="sim_capture_smart">
+		<text>Захватить</text>
+	</string>
+	<string id="sim_capture_smart_text">
+		<text>Необходимо захватить и удержать под своим контролем указанный объект</text>
+	</string>
+	<string id="sim_capture_wait_smart">
+		<text>Удержать точку до прихода союзников</text>
+	</string>
+	<string id="sim_defend_smart">
+		<text>Защитить лагерь</text>
+	</string>
+	<string id="sim_defend_smart_delay">
+		<text>Прийти на помощь</text>
+	</string>
+	<string id="sim_defend_smart_delay_text">
+		<text>Вокруг данной точки замечен противник. Атака ожидается с минуты на минуту.</text>
+	</string>
+	<string id="sim_defend_smart_text">
+		<text>На отряд напал противник. Необходимо помочь им отразить нападение.</text>
+	</string>
+	<string id="sim_eliminate_smart">
+		<text>Уничтожить противника</text>
+	</string>
+	<string id="sim_eliminate_smart_text">
+		<text>Уничтожить противника в ключевой точке</text>
+	</string>
+	<string id="sim_find_upgrade">
+		<text>Найти усовершенствование</text>
+	</string>
+	<string id="sim_find_upgrade_consent">
+		<text>Согласен?</text>
+	</string>
+	<string id="sim_recover_item">
+		<text>Вернуть предмет:</text>
+	</string>
+	<string id="sim_repeal_counterattack">
+		<text>Отразить контратаку противника на точку</text>
+	</string>
+	<string id="sim_take_reward">
+		<text>Получить награду</text>
+	</string>
+	<string id="sim_take_reward_text">
+		<text>Награда ждёт у торговца группировки</text>
+	</string>
+	<string id="st_sim_eliminate_path_smart">
+		<text>Расчистить дорогу</text>
+	</string>
+	<string id="st_sim_eliminate_path_text">
+		<text>Необходимо помочь пробиться отряду союзников</text>
+	</string>
+	<string id="st_sim_eliminate_resource_smart">
+		<text>Уничтожить противника</text>
+	</string>
+	<string id="st_sim_eliminate_resource_text">
+		<text>Нужно выбить противника с данной территории: это ослабит его позиции</text>
+	</string>
+	<string id="test_storyline_task_text">
+		<text>Подойти к бочке</text>
+	</string>
+	<string id="tm_random_task_bring_item">
+		<text>шт.</text>
+	</string>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+		<string id="esc_tr_1_text">
+		<text>"Пришли. Собак постреляли. База наша. Припрятал я чуток хабара, чтобы в рюкзаке лишнего не таскать. На задание пойду, заберу."</text>
+	</string>
+	<string id="esc_tr_2_text">
+		<text>"Скоро отправлюсь на север, лишние вещи оставлю тут."</text>
+	</string>
+	<string id="esc_tr_3_text">
+		<text>"Опытные сталкеры вчера к нам пришли, завтра двинемся в Тёмную долину. Я свои ценности решил тут оставить, таскать их несподручно."</text>
+	</string>
+	<string id="esc_tr_4_text">
+		<text>"Наши говорят, что военные готовят операцию по захвату Кордона. Фиг знает...Но лишний груз я спрятал в схрон."</text>
+	</string>
+	<string id="esc_tr_5_text">
+		<text>"Не уверен я, что живым с ходки вернусь, решил ценное всё в схрон скинуть. А из ценного .... бомж блять, а не сталкер. "</text>
+	</string>
+	<string id="esc_tr_6_text">
+		<text>"Заховал барахлишко. Надеюсь, не найдут. С собой тащить в облом..."</text>
+	</string>
+	<string id="esc_tr_7_text">
+		<text>"Мой первый тайник! Все же делают...я тоже хочу..."</text>
+	</string>
+	<string id="esc_tr_8_text">
+		<text>"Костыль дал информацию о схроне, хрен знает, что там в действительности есть."</text>
+	</string>
+	<string id="esc_tr_9_text">
+		<text>"Купил вчера у сталкера инфу о схроне. Скоро вылазка на север, надо забрать их."</text>
+	</string>
+	<string id="esc_tr_10_text">
+		<text>"Пиздить не хорошо, но блин у Лёши спиздить - святое дело! Он законал своими приключениями хвалится. Вот брешет, брешет точно знаю. Ну ничего, вот теперь ему только ныть о том, что хабар у него скоммуниздили. Пока в схрон его скинул, как дело уляжется заберу."</text>
+	</string>
+	<string id="esc_tr_11_text">
+		<text>"Нашёл на днях КПК потерянный. Долго возился я с паролем конечно, но это того стоило. Вот координаты имеются интересные, надо проверить."</text>
+	</string>
+	<string id="esc_tr_12_text">
+		<text>"Насобираю хабара побольше, тогда всё разом барыгам загоню. Туда сюда бегать не сподручно."</text>
+	</string>
+	<string id="esc_tr_13_text">
+		<text>"Никита ушёл на север с пацанами, вещички мне оставил, а сегодня мы с пацанами решили на Агропром отправить. Кинул его вещи пока в схрон. Не буду же я с собой таскать"</text>
+	</string>
+	<string id="esc_tr_14_text">
+		<text>"Сколько Зону не топчу, только больше убеждаюсь, что мородёрить в первую очередь надо кпк. Там столько инфы полезной, мама не горюй. Вот у сталка инфа о схроне нашлась."</text>
+	</string>
+	<string id="esc_tr_15_text">
+		<text>"Вот барыга этот Сидор. Цены на хабар так снизил, что смысла сейчас продавать совсем нет. Холдить придётся, продадим позже на хаях."</text>
+	</string>
+	<string id="esc_tr_16_text">
+		<text>"Закинул вещи лишние в тайничок пару недель назад. Надо забрать бы и продать. Всё равно не пользуюсь."</text>
+	</string>
+	<string id="esc_tr_17_text">
+		<text>"Вещички решил свои по дороге скинуть в тайничок. Напарнику сказал, мол по дороге уронил. Этот лох повёлся. Даже предложил оставшийся хабар поделить. Ебать он тупой, в следующий раз его снова возьму."</text>
+	</string>
+	<string id="esc_tr_18_text">
+		<text>"Как пошла эта бодяга с перестрелкой, особо времени хабар прятать не было. Придет пора - вернусь за вещами"</text>
+	</string>
+	<string id="esc_tr_19_text">
+		<text>"Нашел временное местечко, спрятал свои сокровища там на время. Будет случай - перенесу в нормальный схрон."</text>
+	</string>
+	<string id="esc_tr_20_text">
+		<text>"Время нынче неспокойное. Хотя когда у нас лафа была? Да, никогда. Хабар в схрон запрятал, чтобы лишнее не таскать. Это будет последней моей ходкой. Потом надо на Большую землю выбираться. Как там родаки интересно."</text>
+	</string>
+	<string id="esc_tr_21_text">
+		<text>"Пока наши стреляли собак слепошарых, я припрятал свои вещички. Удобный всё таки случай, чтобы меня никто не видел."</text>
+	</string>
+	<string id="esc_tr_22_text">
+		<text>"Не знал, выберусь ли из той передряги живым, вот и сунул вещи в ближайшее уютное место. Когда нибудь заберу"</text>
+	</string>
+	<string id="esc_tr_23_text">
+		<text>"Вещички кинул в тайник, вот тут смотреть надо, все что найдешь - твое, я если что в Рыжем лесу. Ты тоже подтягивайся.."</text>
+	</string>
+	<string id="esc_tr_24_text">
+		<text>"Ученые говорят нехилые бабки платят... Но чтоб до них добраться снаряга нужна...Будем копить..."</text>
+	</string>
+	<string id="esc_tr_25_text">
+		<text>"Эти чудилы гадают, куда же их добро из тайников девается? Вот умора!"</text>
+	</string>
+	<string id="esc_tr_26_text">
+		<text>"Когда мы с братками отбивались от собак в погонах, я зарыл кое-какое добро. Пусть полежит."</text>
+	</string>
+	<string id="esc_tr_27_text">
+		<text>"Мы с Васей ходили посмотреть, чё да как. Тут Васю и настигла ментовская пуля. А я тут ни при чём. Пуля - дура. Вещички схоронил на месте."</text>
+	</string>
+	<string id="esc_tr_28_text">
+		<text>"С Андрюхиного КПК переписал, где он спрятал хабар, когда время будет обязательно заберу, он сталкер матёрый, по любому что-то жирное прятал."</text>
+	</string>
+	<string id="esc_tr_29_text">
+		<text>"У Коляна в кпк координаты схрона были. Судя по всему он там уйму хабара прятал. Жалко Коляна. Угораздило же его в кисель вляпаться, теперь не жилец..."</text>
+	</string>
+
+</string_table>
+
+
+

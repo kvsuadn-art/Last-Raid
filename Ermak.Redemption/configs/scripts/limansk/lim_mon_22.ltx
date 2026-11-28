@@ -1,0 +1,16 @@
+[logic]
+active = walker@1
+post_combat_time = 0,0
+[no_smart]
+
+[walker@1]
+path_walk = lim_mon_22_pos_camper
+path_look = lim_mon_22_look_camper
+meet = no_meet
+on_info = {+restr_snaiper} walker@2
+
+[walker@2]
+path_walk = lim_mon_22_pos_camper
+path_look = lim_mon_22_look_camper
+meet = no_meet
+

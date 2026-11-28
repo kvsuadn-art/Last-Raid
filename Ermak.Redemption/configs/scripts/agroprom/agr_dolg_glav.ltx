@@ -1,0 +1,29 @@
+[logic]
+active = walker@1
+post_combat_time = 0,0
+[no_smart]
+
+[walker@1]
+path_walk = dolg_glav_pos1
+path_look = dolg_glav_look1
+invulnerable = true
+combat_ignore_cond = always
+meet = no_meet
+on_info = {=dist_to_actor_le(4)} remark
+
+[remark]
+snd = nil
+anim = ward_noweap
+target = actor
+meet = no_meet
+invulnerable = true
+combat_ignore_cond = always
+on_info = {+quest_14_done} walker@2
+
+[walker@2]
+path_walk = dolg_glav_pos2
+path_look = dolg_glav_look2
+invulnerable = true
+combat_ignore_cond = always
+meet = no_meet
+

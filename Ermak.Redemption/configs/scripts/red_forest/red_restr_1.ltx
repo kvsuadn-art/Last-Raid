@@ -1,0 +1,20 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {!black_screen} sr_idle@1 %=teleport_actor(red_actor_pos:red_actor_look) =disable_level_changer(527) +quest_23_done =bridge_down()%
+
+[sr_idle@1]
+on_actor_inside = sr_idle@2 %=give_inited_task(storyline:quest_24:stalker) +quest_24_done1%
+
+[sr_idle@2]
+on_info = {+red_death_1 +red_death_2 +red_death_3 +red_death_4} sr_idle@3
+
+[sr_idle@3]
+on_info = {+red_death_5 +red_death_6 +red_death_7 +red_death_8} sr_idle@4 %+quest_24_done%
+
+[sr_idle@4]
+on_timer = 1500 | sr_idle@5 %=give_inited_task(storyline:quest_25:stalker) =enable_level_changer(527)%
+
+[sr_idle@5]
+

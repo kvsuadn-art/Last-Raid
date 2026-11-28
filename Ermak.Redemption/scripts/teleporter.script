@@ -1,0 +1,266 @@
+class "teleporter" (CUIScriptWnd)
+
+function teleporter:__init() super()
+	self:InitControls()
+	self:InitCallBacks()
+end
+
+function teleporter:__finalize()
+end
+
+function teleporter:InitControls()
+	local xml = CScriptXmlInit()
+	self:SetWndRect(Frect():set(0,0,1024,768))
+	xml:ParseFile("teleporter.xml")
+	self.Static1 = xml:InitStatic("Static1", self)
+	self:Register(xml:Init3tButton("Static1:button5", self.Static1), "button5")
+	self:Register(xml:Init3tButton("Static1:button6", self.Static1), "button6")
+	self:Register(xml:Init3tButton("Static1:button7", self.Static1), "button7")
+	self:Register(xml:Init3tButton("Static1:button8", self.Static1), "button8")
+	self:Register(xml:Init3tButton("Static1:button9", self.Static1), "button9")
+	self:Register(xml:Init3tButton("Static1:button10", self.Static1), "button10")
+	xml:InitStatic("Static1:Static4", self.Static1)
+
+end
+
+function teleporter:InitCallBacks()
+	self:AddCallback("button5", ui_events.BUTTON_CLICKED, self.button5_button_clicked, self)
+	self:AddCallback("button6", ui_events.BUTTON_CLICKED, self.button6_button_clicked, self)
+	self:AddCallback("button7", ui_events.BUTTON_CLICKED, self.button7_button_clicked, self)
+	self:AddCallback("button8", ui_events.BUTTON_CLICKED, self.button8_button_clicked, self)
+	self:AddCallback("button9", ui_events.BUTTON_CLICKED, self.button9_button_clicked, self)
+	self:AddCallback("button10", ui_events.BUTTON_CLICKED, self.button10_button_clicked, self)
+end
+
+function teleporter:button5_button_clicked()--север
+if db.actor:object("art_black") then
+	if level.name() == "agroprom" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(45.46170425415,15.490872383118,154.69815063477))
+	end
+	if level.name() == "darkvalley" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(62.127052307129,5.3504438400269,105.96143341064))
+	end
+	if level.name() == "escape" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(15.034039497375,16.413576126099,683.24530029297))
+	end
+	if level.name() == "garbage" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(131.99565124512,-3.0920007228851,259.79995727539))
+	end
+	if level.name() == "military" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "limansk" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "red_forest" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "yantar" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+	self:GetHolder():start_stop_menu(self, true)
+end
+
+function teleporter:button6_button_clicked()-- запад
+if db.actor:object("art_black") then
+	if level.name() == "agroprom" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-148.2575378418,4.3970808982849,61.332572937012))
+	end
+	if level.name() == "darkvalley" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-123.90816497803,-0.67113649845123,-255.17994689941))
+	end
+	if level.name() == "escape" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-121.3826751709,9.0586605072021,91.701858520508))
+	end
+	if level.name() == "garbage" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-219.79638671875,-2.7874555587769,87.589630126953))
+	end
+	if level.name() == "military" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "limansk" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "red_forest" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "yantar" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+	self:GetHolder():start_stop_menu(self, true)
+end
+
+function teleporter:button7_button_clicked()-- восток
+if db.actor:object("art_black") then
+	if level.name() == "agroprom" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(186.73811340332,8.2019910812378,51.141944885254))
+	end
+	if level.name() == "darkvalley" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(162.61215209961,0.15069296956062,-221.34870910645))
+	end
+	if level.name() == "escape" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(310.28143310547,10.820172309875,178.31935119629))
+	end
+	if level.name() == "garbage" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(209.33511352539,-2.8203747272491,71.244606018066))
+	end
+	if level.name() == "military" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "limansk" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "red_forest" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "yantar" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+	self:GetHolder():start_stop_menu(self, true)
+end
+
+function teleporter:button8_button_clicked()-- юг
+if db.actor:object("art_black") then
+	if level.name() == "agroprom" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-15.169750213623,-5.1417427062988,-283.60296630859))
+	end
+	if level.name() == "darkvalley" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-16.889724731445,-4.7086615562439,-474.39697265625))
+	end
+	if level.name() == "escape" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-140.16094970703,-12.638795852661,-117.90953063965))
+	end
+	if level.name() == "garbage" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-12.355067253113,2.5792319774628,-270.38433837891))
+	end
+	if level.name() == "military" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "limansk" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "red_forest" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "yantar" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+	self:GetHolder():start_stop_menu(self, true)
+end
+
+function teleporter:button9_button_clicked()-- центр
+if db.actor:object("art_black") then
+	if level.name() == "agroprom" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-36.186450958252,1.6499426364899,-72.38207244873))
+	end
+	if level.name() == "darkvalley" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(40.010322570801,0.046117037534714,-243.42469787598))
+	end
+	if level.name() == "escape" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(75.255516052246,20.189317703247,157.03472900391))
+	end
+	if level.name() == "garbage" then
+	level.add_pp_effector("blink.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(16.633028030396,0.45159748196602,-15.098045349121))
+	end
+	if level.name() == "military" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "limansk" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "red_forest" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "yantar" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+	self:GetHolder():start_stop_menu(self, true)
+end
+
+function teleporter:button10_button_clicked()-- логово адептов
+if db.actor:object("art_black") then
+	if level.name() == "agroprom" then
+	level.add_pp_effector("black.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-13.031539916992,24.478490829468,134.58898925781))
+	end
+	if level.name() == "darkvalley" then
+	level.add_pp_effector("black.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(121.27182769775,24.058832168579,-259.79327392578))
+	end
+	if level.name() == "escape" then
+	level.add_pp_effector("black.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-80.699195861816,36.313884735107,355.50936889648))
+	end
+	if level.name() == "garbage" then
+	level.add_pp_effector("black.ppe", 20080703, false)
+	db.actor:set_actor_position(vector():set(-98.386421203613,15.1467628479,-157.15455627441))
+	end
+	if level.name() == "military" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "limansk" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "red_forest" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+	if level.name() == "yantar" then
+	news_manager.news_tips("ermak_icon","teleporter_no","other_icon")
+	end
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+	self:GetHolder():start_stop_menu(self, true)
+end
+
+function teleporter:Hide()
+	self:GetHolder():start_stop_menu(self, true)
+end
+

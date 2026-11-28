@@ -1,0 +1,28 @@
+[logic]
+active = walker@0
+post_combat_time = 0,0
+on_death = death
+[no_smart]
+
+[death]
+on_info = %+yan_death_11%
+
+[walker@0]
+path_walk = yan_mon_1_pos
+invulnerable = true
+combat_ignore_cond = always
+meet = no_meet
+on_info = {+yan_attack} walker@1
+
+[walker@1]
+path_walk = yan_mon_1_pos
+path_look = yan_mon_1_look
+invulnerable = true
+combat_ignore_cond = always
+meet = no_meet
+on_timer = 7000 | walker@2 %=drop_npc_item(wpn_rpg7)+yan_attack2%
+
+[walker@2]
+path_walk = yan_attack_1
+meet = no_meet
+

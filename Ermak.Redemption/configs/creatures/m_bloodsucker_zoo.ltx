@@ -1,0 +1,40 @@
+
+[bloodsucker_weak_zoo]:m_bloodsucker_e
+$spawn        	= "monsters\bloodsuckers\bloodsucker_01_weak_zoo"
+visual        	= monsters\krovosos\krovosos
+icon        	= ui_npc_monster_krovosos
+panic_threshold = 0.5
+rank        	= 400
+immunities_sect = bloodsucker_immunities_weak
+attack_params   = bloodsucker_attack_params_weak
+spec_rank     	= weak
+community     	= zoo_monster
+
+invisibility_activate_delay = 5000
+
+[bloodsucker_normal_zoo]:m_bloodsucker_e
+$spawn        = "monsters\bloodsuckers\bloodsucker_02_normal_zoo"
+visual        = monsters\krovosos\krovosos
+
+icon        = ui_npc_monster_krovosos
+panic_threshold   = 0.2
+rank        = 500
+immunities_sect   = bloodsucker_immunities_normal
+attack_params   = bloodsucker_attack_params_normal
+spec_rank     = normal
+community     = zoo_monster
+invisibility_activate_delay = 3500
+
+
+[bloodsucker_strong_zoo]:m_bloodsucker_e
+$spawn        = "monsters\bloodsuckers\bloodsucker_03_strong_zoo"
+visual        = monsters\krovosos\krovosos
+icon        = ui_npc_monster_krovosos_strong
+Predator_Visual   = monsters\krovosos\krovosos_strong_xray
+panic_threshold   = 0.05
+rank        = 700
+immunities_sect   = bloodsucker_immunities_strong
+attack_params   = bloodsucker_attack_params_strong
+spec_rank     = strong
+community     = zoo_monster
+invisibility_activate_delay = 1500

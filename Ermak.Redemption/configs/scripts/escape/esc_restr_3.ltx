@@ -1,0 +1,27 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {+quest_2_done} sr_idle@1
+
+[sr_idle@1]
+on_actor_inside = sr_idle@2 %+quest_3_done1 =mina_drop%
+
+[sr_idle@2]
+on_info = {+esc_monolith_1} sr_idle@3 %+quest_4_done%
+on_info2 = {+esc_monolith_2} sr_idle@3 %+quest_4_done%
+on_info3 = {+esc_monolith_3} sr_idle@3 %+quest_4_done%
+on_info4 = {+esc_monolith_4} sr_idle@3 %+quest_4_done%
+on_info5 = {+esc_monolith_5} sr_idle@3 %+quest_4_done%
+on_info6 = {+esc_monolith_6} sr_idle@3 %+quest_4_done%
+on_info7 = {+esc_monolith_7} sr_idle@3 %+quest_4_done%
+on_info8 = {+esc_monolith_8} sr_idle@3 %+quest_4_done%
+on_info9 = {+esc_monolith_9} sr_idle@3 %+quest_4_done%
+on_info10 = {+esc_monolith_10} sr_idle@3 %+quest_4_done%
+
+[sr_idle@3]
+on_info = sr_idle@4 %=hit_npc_from_actor(2001) =hit_npc_from_actor(2002) =hit_npc_from_actor(2003) =hit_npc_from_actor(2004) =hit_npc_from_actor(2005) =hit_npc_from_actor(2006) =hit_npc_from_actor(2007) =hit_npc_from_actor(2008) =hit_npc_from_actor(2009) =hit_npc_from_actor(2010)%
+
+[sr_idle@4]
+
+

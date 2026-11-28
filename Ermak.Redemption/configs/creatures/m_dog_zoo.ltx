@@ -1,0 +1,43 @@
+[dog_weak_zoo]:m_dog_e
+$spawn				= "monsters\dogs\dog_01_weak_zoo"
+visual				= monsters\dog\dog
+corpse_visual		= monsters\dog\dog_dead
+icon				= ui_npc_monster_dog
+panic_threshold		= 0.0 ;0.2
+rank				= 100
+immunities_sect		= dog_immunities_weak
+attack_params		= dog_attack_params_weak
+spec_rank			= weak
+community			= zoo_monster
+
+eye_fov				 = 100
+eye_range			 = 20
+time_quant			 = 0.003
+
+
+[dog_normal_zoo]:m_dog_e
+$spawn				= "monsters\dogs\dog_02_normal_zoo"
+visual				= monsters\dog\dog_red
+corpse_visual		= monsters\dog\dog_red_dead
+icon				= ui_npc_monster_dog_red
+panic_threshold		= 0.0 ;0.2
+rank				= 150
+immunities_sect		= dog_immunities_normal
+attack_params		= dog_attack_params_normal
+spec_rank			= normal
+community			= zoo_monster
+
+
+[dog_strong_zoo]:m_dog_e
+$spawn				= "monsters\dogs\dog_03_strong_zoo"
+visual				= monsters\dog\dog_white
+corpse_visual		= monsters\dog\dog_white_dead
+icon				= ui_npc_monster_dog_white
+panic_threshold		= 0.0 ;0.2
+rank				= 200
+immunities_sect		= dog_immunities_strong
+attack_params		= dog_attack_params_strong
+spec_rank			= strong
+community			= zoo_monster
+
+

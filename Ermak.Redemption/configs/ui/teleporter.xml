@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<teleporter>
+    <Static1 x="327" y="183" width="578" height="365" stretch="1">
+        <texture>ui_PDA</texture>
+        <button5 x="223" y="82" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">teleporter_up</text>
+        </button5>
+        <button6 x="52" y="171" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">teleporter_left</text>
+        </button6>
+        <button7 x="401" y="171" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">teleporter_right</text>
+        </button7>
+        <button8 x="223" y="269" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">teleporter_down</text>
+        </button8>
+        <button9 x="223" y="171" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">teleporter_centr</text>
+        </button9>
+        <button10 x="52" y="82" width="117" height="29">
+            <texture>ui_button_ordinary</texture>
+            <text font="letterica16" x="0" y="0" align="c" vert_align="c" r="255" g="255" b="255">teleporter_hub</text>
+        </button10>
+        <Static4 x="15" y="16" width="550" height="328" stretch="1">
+            <texture>ui_pda2_noice</texture>
+        </Static4>
+    </Static1>
+</teleporter>

@@ -1,0 +1,82 @@
+class "tele_com" (CUIScriptWnd)
+
+function tele_com:__init() super()
+	self:InitControls()
+	self:InitCallBacks()
+end
+
+function tele_com:__finalize()
+end
+
+function tele_com:InitControls()
+	local xml = CScriptXmlInit()
+	self:SetWndRect(Frect():set(0,0,1024,768))
+	xml:ParseFile("tele_com.xml")
+	self.Static1 = xml:InitStatic("Static1", self)
+	self:Register(xml:Init3tButton("Static1:button1", self.Static1), "button1")
+	self:Register(xml:Init3tButton("Static1:button2", self.Static1), "button2")
+	self:Register(xml:Init3tButton("Static1:button3", self.Static1), "button3")
+	self:Register(xml:Init3tButton("Static1:button4", self.Static1), "button4")
+	self.Static2 = xml:InitStatic("Static1:Static2", self.Static1)
+
+end
+
+function tele_com:InitCallBacks()
+	self:AddCallback("button1", ui_events.BUTTON_CLICKED, self.button1_button_clicked, self)
+	self:AddCallback("button2", ui_events.BUTTON_CLICKED, self.button2_button_clicked, self)
+	self:AddCallback("button3", ui_events.BUTTON_CLICKED, self.button3_button_clicked, self)
+	self:AddCallback("button4", ui_events.BUTTON_CLICKED, self.button4_button_clicked, self)
+end
+
+function tele_com:button1_button_clicked()
+if db.actor:object("art_black") then
+level.add_pp_effector("blink.ppe", 20080703, false)
+alife():create("mon_com_1", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id())
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function tele_com:button2_button_clicked()
+if db.actor:object("art_black") then
+level.add_pp_effector("blink.ppe", 20080703, false)
+alife():create("mon_com_2", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id())
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function tele_com:button3_button_clicked()
+if db.actor:object("art_black") then
+level.add_pp_effector("blink.ppe", 20080703, false)
+alife():create("mon_com_3", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id())
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function tele_com:button4_button_clicked()
+if db.actor:object("art_black") then
+level.add_pp_effector("blink.ppe", 20080703, false)
+alife():create("mon_com_4", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id())
+db.actor:drop_item(db.actor:object("art_black")) 
+alife():release(alife():object(db.actor:object("art_black"):id()), true) 
+else 
+news_manager.news_tips("st_actor_name","tele_com_text","ermak_icon")
+end
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function tele_com:Hide()
+	self:GetHolder():start_stop_menu(self, true)
+end
+

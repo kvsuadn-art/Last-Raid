@@ -1,0 +1,357 @@
+#include "tm_sim.ltx"
+#include "tm_upgrades.ltx"
+;on_complete = %%
+
+[list]:list_tm_sim, list_tm_upgrades
+quest_1
+quest_2
+quest_3
+quest_4
+quest_5
+quest_6
+quest_7
+quest_8
+quest_9
+quest_10
+quest_11
+quest_12
+quest_13
+quest_14
+quest_15
+quest_16
+quest_17
+quest_18
+quest_19
+quest_20
+quest_21
+quest_22
+quest_23
+quest_24
+quest_25
+quest_26
+quest_27
+
+
+[quest_1];Подготовится к обороне
+type = storyline
+task_type = additional
+spot = no_spot
+target_cond = true
+prior = 1
+name = quest_1
+text = tquest_1
+condlist_0 = {+quest_1_done} complete
+target_story_ids = 1
+auto_name = false
+
+[quest_2];Найти мины
+type = storyline
+task_type = additional
+spot = no_spot
+target_cond = true
+prior = 1
+name = quest_2
+text = tquest_2
+condlist_0 = {+quest_2_done} complete
+target_story_ids = 1
+auto_name = false
+
+[quest_3];Установить мины
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_3
+text = tquest_3
+condlist_0 = {+quest_3_done} complete
+target_story_ids = 3
+auto_name = false
+
+[quest_4];Занять оборонительную позицию
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_4
+text = tquest_4
+condlist_0 = {+quest_4_done2} complete
+target_story_ids = 4
+auto_name = false
+
+[quest_5];Отбить атаку
+type = storyline
+task_type = additional
+spot = no_spot
+target_cond = true
+prior = 1
+name = quest_5
+text = tquest_5
+condlist_0 = {+quest_5_done} complete
+target_story_ids = 3
+auto_name = false
+
+[quest_6];Поговорить с Мирой
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_6
+text = tquest_6
+condlist_0 = {+quest_6_done} complete
+target_story_ids = 6
+auto_name = false
+
+[quest_7];Идти на Болота
+type = storyline
+task_type = additional
+spot = crlc_big
+target_cond = true
+prior = 1
+name = quest_7
+text = tquest_7
+condlist_0 = {+quest_7_done} complete
+target_story_ids = 7
+auto_name = false
+
+[quest_8];Осмотреть Рыбацкий хутор
+type = storyline
+task_type = additional
+spot = crlc_big
+target_cond = true
+prior = 1
+name = quest_8
+text = tquest_8
+condlist_0 = {+quest_8_done} complete
+target_story_ids = 8
+auto_name = false
+
+[quest_9];Осмотреть Механизированный двор
+type = storyline
+task_type = additional
+spot = crlc_big
+target_cond = true
+prior = 1
+name = quest_9
+text = tquest_9
+condlist_0 = {+quest_9_done} complete
+target_story_ids = 9
+auto_name = false
+
+[quest_10];Осмотреть Церковь
+type = storyline
+task_type = additional
+spot = crlc_big
+target_cond = true
+prior = 1
+name = quest_10
+text = tquest_10
+condlist_0 = {+quest_10_done} complete
+target_story_ids = 10
+auto_name = false
+
+[quest_11];Осмотреть Развалины хутора
+type = storyline
+task_type = additional
+spot = crlc_big
+target_cond = true
+prior = 1
+name = quest_11
+text = tquest_11
+condlist_0 = {+quest_11_done} complete
+target_story_ids = 11
+auto_name = false
+
+[quest_12];Отдохнуть
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_12
+text = tquest_12
+condlist_0 = {+quest_12_done2} complete
+target_story_ids = 12
+auto_name = false
+
+[quest_13];Отправится на Агропром
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_13
+text = tquest_13
+condlist_0 = {+quest_13_done} complete
+target_story_ids = 13
+auto_name = false
+
+[quest_14];Найти командира базы
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_14
+text = tquest_14
+condlist_0 = {+quest_14_done} complete
+target_story_ids = 14
+auto_name = false
+
+[quest_15];Занять позицию
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_15
+text = tquest_15
+condlist_0 = {+quest_15_done} complete
+target_story_ids = 16
+auto_name = false
+
+[quest_16];Дождаться сигнала командира
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_16
+text = tquest_16
+condlist_0 = {+quest_16_done} complete
+target_story_ids = 16
+auto_name = false
+
+[quest_17];Добежать до тропы на Янтарь
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_17
+text = tquest_17
+condlist_0 = {=actor_on_level(yantar)} complete
+target_story_ids = 17
+auto_name = false
+
+[quest_18];Защитить бункер
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_18
+text = tquest_18
+condlist_0 = {+quest_18_done} complete
+target_story_ids = 18
+auto_name = false
+
+[quest_19];Поговорить с Лектором
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_19
+text = tquest_19
+condlist_0 = {+quest_19_done} complete
+target_story_ids = 19
+auto_name = false
+
+[quest_20];Поговорить с Сахаровым
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = false
+prior = 1
+name = quest_20
+text = tquest_20
+condlist_0 = {+quest_20_done} complete
+target_story_ids = 18
+auto_name = false
+
+[quest_21];Найти ассистента с артефактом
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_21
+text = tquest_21
+condlist_0 = {+quest_21_done} complete
+target_story_ids = 21
+auto_name = false
+
+[quest_22];Найти ассистента с данными
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_22
+text = tquest_22
+condlist_0 = {+quest_22_done} complete
+target_story_ids = 22
+auto_name = false
+
+[quest_23];Идти в Рыжий лес
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_23
+text = tquest_23
+condlist_0 = {=actor_on_level(red_forest)} complete
+target_story_ids = 813
+auto_name = false
+
+[quest_24];Помочь Долгу отбить атаку фанатиков
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_24
+text = tquest_24
+condlist_0 = {+quest_24_done} complete
+target_story_ids = 516
+auto_name = false
+
+[quest_25];Идти в Лиманск
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_25
+text = tquest_25
+condlist_0 = {=actor_on_level(limansk)} complete
+target_story_ids = 527
+auto_name = false
+
+[quest_26];Добраться до антенн
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_26
+text = tquest_26
+condlist_0 = {+quest_26_done} complete
+target_story_ids = 26
+auto_name = false
+
+[quest_27];Прикрыть Лектора
+type = storyline
+task_type = additional
+spot = primary_task_location
+target_cond = true
+prior = 1
+name = quest_27
+text = tquest_27
+condlist_0 = {+quest_27_done} complete
+target_story_ids = 26
+auto_name = false

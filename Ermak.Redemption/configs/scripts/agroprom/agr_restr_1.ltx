@@ -1,0 +1,68 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {!black_screen} sr_idle@1 %=run_postprocess(black) =teleport_actor(agr_start_pos:agr_start_look) =disable_level_changer(17) +quest_13_done%
+
+[sr_idle@1]
+on_timer = 2000 | sr_idle@2 %=play_sound(news_65) =news_65%
+
+[sr_idle@2]
+on_info = {!is_playing_sound} sr_idle@4 %=give_inited_task(storyline:quest_14:stalker)%
+
+[sr_idle@3]
+on_info = {=distance_to_obj_le(14:50)} sr_idle@4 %=play_sound(news_68) =news_68%
+
+[sr_idle@4]
+on_info = {=distance_to_obj_le(14:4)} sr_idle@5 %=play_sound(news_69) =news_69%
+
+[sr_idle@5]
+on_info = {!is_playing_sound} sr_idle@6 %=play_sound(news_70) =news_70%
+
+[sr_idle@6]
+on_info = {!is_playing_sound} sr_idle@7 %=play_sound(news_71) =news_71%
+
+[sr_idle@7]
+on_info = {!is_playing_sound} sr_idle@8 %=play_sound(news_72) =news_72%
+
+[sr_idle@8]
+on_info = {!is_playing_sound} sr_idle@9 %=play_sound(news_73) =news_73%
+
+[sr_idle@9]
+on_info = {!is_playing_sound} sr_idle@10 %=play_sound(news_74) =news_74%
+
+[sr_idle@10]
+on_info = {!is_playing_sound} sr_idle@11 %=play_sound(news_75) =news_75%
+
+[sr_idle@11]
+on_info = {!is_playing_sound} sr_idle@12 %=play_sound(news_76) =news_76%
+
+[sr_idle@12]
+on_info = {!is_playing_sound} sr_idle@13 %=play_sound(news_77) =news_77%
+
+[sr_idle@13]
+on_info = {!is_playing_sound} sr_idle@14 %=give_inited_task(storyline:quest_15:stalker) +quest_14_done%
+
+[sr_idle@14]
+on_info = {+quest_15_done} sr_idle@15 %=give_inited_task(storyline:quest_16:stalker)%
+
+[sr_idle@15]
+on_timer = 60000 | sr_idle@16 %+quest_16_done%
+
+[sr_idle@16]
+on_timer = 1500 | sr_idle@17 %=play_sound(news_78) =news_78 =enable_level_changer(17) =give_inited_task(storyline:quest_17:stalker)%
+
+[sr_idle@17]
+on_info = {!is_playing_sound} sr_timer
+
+[sr_timer]
+type = dec
+start_value = 120000
+on_value = 0 | sr_idle@18 %=play_sound(wpn_shoot)%
+
+[sr_idle@18]
+on_timer = 700 | sr_idle@19 %=kill_actor%
+
+[sr_idle@19]
+
+

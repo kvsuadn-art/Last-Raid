@@ -1,0 +1,10 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {+quest_3_done1} sr_idle@1
+
+[sr_idle@1]
+on_actor_inside = sr_idle@2 %+quest_4_done2%
+
+[sr_idle@2]

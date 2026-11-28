@@ -1,0 +1,17 @@
+guitar_a = 1, prob=0.7 \n
+wpn_binoc = 1, prob=1 \n
+detector_simple = 1, prob=1 \n
+device_torch = 1, prob=1 \n
+bread = 1, prob=1 \n
+kolbasa = 1, prob=1 \n
+vodka = 1, prob=1 \n
+medkit = 1, prob=0.4 \n
+bandage = 1, prob=0.4 \n
+wpn_addon_silencer = 1,  prob=0.2\n
+wpn_addon_scope = 1,          prob=0.2     \n
+wpn_addon_scope_susat = 1,    prob=0.2        \n
+wpn_addon_grenade_launcher = 1,   prob=0.2 \n
+wpn_addon_grenade_launcher_m203 = 1, prob=0.2 \n
+repair_outfit = 1, prob=0.4 \n
+repair_wpn = 1, prob=0.4 \n
+

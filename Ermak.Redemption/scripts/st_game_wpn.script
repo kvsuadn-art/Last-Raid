@@ -1,0 +1,99 @@
+class "st_game_wpn" (CUIScriptWnd)
+
+function st_game_wpn:__init() super()
+	self:InitControls()
+	self:InitCallBacks()
+end
+
+function st_game_wpn:__finalize()
+end
+
+function st_game_wpn:InitControls()
+	local xml = CScriptXmlInit()
+	self:SetWndRect(Frect():set(0,0,1024,768))
+	xml:ParseFile("st_game_wpn.xml")
+	self.Static1 = xml:InitStatic("Static1", self)
+	self:Register(xml:Init3tButton("Static1:button2", self.Static1), "button2")
+	self:Register(xml:Init3tButton("Static1:button3", self.Static1), "button3")
+	self:Register(xml:Init3tButton("Static1:button4", self.Static1), "button4")
+	self.Static4 = xml:InitStatic("Static1:Static4", self.Static1)
+	self:Register(xml:Init3tButton("Static1:button5", self.Static1), "button5")
+	self.Static5 = xml:InitStatic("Static1:Static5", self.Static1)
+	self.Static6 = xml:InitStatic("Static1:Static6", self.Static1)
+	self.Static7 = xml:InitStatic("Static1:Static7", self.Static1)
+	self.Static8 = xml:InitStatic("Static1:Static8", self.Static1)
+
+end
+
+function st_game_wpn:InitCallBacks()
+	self:AddCallback("button2", ui_events.BUTTON_CLICKED, self.button2_button_clicked, self)
+	self:AddCallback("button3", ui_events.BUTTON_CLICKED, self.button3_button_clicked, self)
+	self:AddCallback("button4", ui_events.BUTTON_CLICKED, self.button4_button_clicked, self)
+	self:AddCallback("button5", ui_events.BUTTON_CLICKED, self.button5_button_clicked, self)
+end
+
+function st_game_wpn:button2_button_clicked()
+alife():create("wpn_lr300", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("wpn_addon_scope_susat", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+db.actor:give_info_portion("st_start_wpn")
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function st_game_wpn:button3_button_clicked()
+alife():create("wpn_ump45", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_11.43x23_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_11.43x23_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_11.43x23_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_11.43x23_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_11.43x23_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+db.actor:give_info_portion("st_start_wpn")
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function st_game_wpn:button4_button_clicked()
+alife():create("wpn_abakan", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.45x39_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.45x39_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.45x39_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.45x39_fmj", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("wpn_addon_scope", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+db.actor:give_info_portion("st_start_wpn")
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function st_game_wpn:button5_button_clicked()
+alife():create("wpn_val", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_9x39_pab9", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_9x39_pab9", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_9x39_pab9", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("wpn_addon_scope", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+db.actor:give_info_portion("st_start_wpn")
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function st_game_wpn:Hide()
+self:GetHolder():start_stop_menu(self, true)
+end
+
+function st_game_wpn:OnKeyboard(dik, keyboard_action)
+CUIScriptWnd.OnKeyboard(self,dik,keyboard_action)
+local bind = dik_to_bind(dik)
+local console = get_console()
+if keyboard_action == ui_events.WINDOW_KEY_PRESSED then
+if dik == DIK_keys.DIK_ESCAPE then
+alife():create("wpn_lr300", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("ammo_5.56x45_ss190", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+alife():create("wpn_addon_scope_susat", db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(),db.actor:id())
+db.actor:give_info_portion("st_start_wpn")
+self:GetHolder():start_stop_menu(self, true)
+end
+end
+return true
+end

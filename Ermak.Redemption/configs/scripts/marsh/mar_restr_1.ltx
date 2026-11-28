@@ -1,0 +1,98 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {!black_screen} sr_idle@1 %=run_postprocess(black) =teleport_actor(actor_marsh_pos:actor_marsh_look) =disable_level_changer(13)%
+
+[sr_idle@1]
+on_timer = 1000 | sr_idle@2 %=play_sound(news_33) =news_33%
+
+[sr_idle@2]
+on_info = {!is_playing_sound} sr_idle@3 %=play_sound(news_34) =news_34%
+
+[sr_idle@3]
+on_info = {!is_playing_sound} sr_idle@4 %=play_sound(news_35) =news_35%
+
+[sr_idle@4]
+on_info = {!is_playing_sound} sr_idle@5 %=give_inited_task(storyline:quest_8:stalker) =give_inited_task(storyline:quest_9:stalker) =give_inited_task(storyline:quest_10:stalker) =give_inited_task(storyline:quest_11:stalker)%
+
+[sr_idle@5]
+on_info = {=actor_has_item(mar_scien_pda)} sr_idle@555 %+quest_8_done +quest_9_done +quest_10_done +quest_11_done%
+
+[sr_idle@555]
+on_timer = 1000 | sr_idle@55 %=play_sound(news_47) =news_47%
+
+[sr_idle@55]
+on_info = {!is_playing_sound} sr_idle@6
+
+[sr_idle@6]
+on_info = {=distance_to_obj_le(55555:8)} sr_idle@7 %=play_sound(news_48) =news_48%
+
+[sr_idle@7]
+on_info = {!is_playing_sound} sr_idle@8 %=play_sound(news_49) =news_49%
+
+[sr_idle@8]
+on_info = {!is_playing_sound} sr_idle@9 %=play_sound(news_50) =news_50%
+
+[sr_idle@9]
+on_info = {!is_playing_sound} sr_idle@10 %=pda_mar_drop =give_inited_task(storyline:quest_12:stalker) +quest_12_done1 +quest_12_done%
+
+[sr_idle@10]
+on_info = {=distance_to_obj_le(12:4)} sr_idle@11 %=run_postprocess(black) =disable_ui_elements(hud) =disable_ui_elements(weapon)%
+
+[sr_idle@11]
+on_timer = 600 | sr_idle@12 %=teleport_actor(mar_son_actor_pos:mar_son_actor_look) +quest_12_done2%
+
+[sr_idle@12]
+on_timer = 1500 | sr_idle@13 %=play_sound(news_51) =news_51%
+
+[sr_idle@13]
+on_info = {!is_playing_sound =distance_to_obj_le(66666:5)} sr_idle@14 %=play_sound(news_52) =news_52%
+
+[sr_idle@14]
+on_info = {!is_playing_sound} sr_idle@15 %=play_sound(news_53) =news_53%
+
+[sr_idle@15]
+on_info = {!is_playing_sound} sr_idle@16 %=play_sound(news_54) =news_54%
+
+[sr_idle@16]
+on_info = {!is_playing_sound} sr_idle@17 %=play_sound(news_55) =news_55%
+
+[sr_idle@17]
+on_info = {!is_playing_sound} sr_idle@18 %=play_sound(news_56) =news_56%
+
+[sr_idle@18]
+on_info = {!is_playing_sound} sr_idle@19 %=play_sound(news_57) =news_57%
+
+[sr_idle@19]
+on_info = {!is_playing_sound} sr_idle@20 %=play_sound(news_58) =news_58%
+
+[sr_idle@20]
+on_info = {!is_playing_sound} sr_idle@21 %=play_sound(news_59) =news_59%
+
+[sr_idle@21]
+on_info = {!is_playing_sound} sr_idle@22 %=play_sound(news_60) =news_60%
+
+[sr_idle@22]
+on_timer = 1000 | sr_idle@23 %=run_postprocess(black)%
+
+[sr_idle@23]
+on_timer = 600 | sr_idle@24 %=teleport_actor(mar_mira_matras_look:mar_mira_matras_pos) =enable_ui_elements(hud) =enable_ui_elements(weapon)%
+
+[sr_idle@24]
+on_timer = 600 | sr_idle@25 %=play_sound(news_61) =news_61%
+
+[sr_idle@25]
+on_info = {!is_playing_sound} sr_idle@26 %=play_sound(news_62) =news_62 +quest_12_done3%
+
+[sr_idle@26]
+on_info = {!is_playing_sound} sr_idle@27 %=play_sound(news_63) =news_63%
+
+[sr_idle@27]
+on_info = {!is_playing_sound} sr_idle@28 %=play_sound(news_64) =news_64%
+
+[sr_idle@28]
+on_info = {!is_playing_sound} sr_idle@29 %=give_inited_task(storyline:quest_13:stalker) =enable_level_changer(13)%
+
+[sr_idle@29]
+

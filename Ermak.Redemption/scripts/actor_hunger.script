@@ -1,0 +1,122 @@
+--[[---------------------------------------------------------------------------------------
+	File              : actor_hunger.script
+	Description       : Голод + индикатор голода для ЧН
+	Created           : 16.09.2015
+	Author            : naxac
+--]]---------------------------------------------------------------------------------------
+hunger = 0
+
+local sys_ini = system_ini()
+
+local satiety_v = 0.000015			-- скорость уменьшения сытости со временем
+local satiety_critical = 90			-- критическое значения сытости (в процентах от 0..100) когда здоровье начианает уменьшаться (в конфиге диапазон 0...1)
+local satiety_p_crit = 50			-- значение сытости, при котором начинает уменьшаться сила и высвечивается индикатор
+local satiety_power_v = -0.097		-- увеличение силы при уменьшении сытости
+local satiety_health_v = -0.0008	-- увеличение здоровья при критическом голоде
+
+local upd_gtime
+
+function hunger_update(time)
+	local game_time = game.time()
+	if (upd_gtime or 0) < game_time then
+		upd_gtime = game_time+1000	-- апдейтим по игровым секундам
+		
+		hunger = math.min(hunger+satiety_v, 100)
+	
+		local hud = get_hud():GetCustomStatic("critical_hunger")
+		if hunger>=satiety_p_crit then
+			local dlt = hunger-satiety_p_crit
+			local lim = 100-satiety_p_crit
+			local k = dlt/(lim*20)
+			db.actor.power = satiety_power_v*k
+			
+			if hud == nil then
+				hud = get_hud():AddCustomStatic("critical_hunger", true)
+			end
+			hud:wnd():SetColor(this.get_color_RG(hunger, lim, satiety_p_crit))
+		elseif hud~=nil then
+			get_hud():RemoveCustomStatic("critical_hunger")
+		end
+		
+		if hunger>=satiety_critical then
+			db.actor.health = satiety_health_v
+		end
+	end
+end
+
+function on_load_game()
+	satiety_v			= sys_ini:r_float	("actor_condition", "satiety_v")
+	satiety_critical	= sys_ini:r_float	("actor_condition", "satiety_critical_n") *100
+	satiety_p_crit		= sys_ini:r_float	("actor_condition", "satiety_power_critical") *100
+	satiety_power_v		= sys_ini:r_float	("actor_condition", "satiety_power_v_n")
+	satiety_health_v	= sys_ini:r_float	("actor_condition", "satiety_health_v_n")
+	hunger				= load_variable		("actor_hunger",    0)
+end
+
+function on_save()
+	save_variable("actor_hunger", hunger)
+--	news_manager.send_tip(db.actor, "Actor hunger: "..hunger.." %")
+end
+
+function use_callback(item)
+	local section = item:section()
+	if sys_ini:line_exist(section, "eat_satiety") then
+		hunger = math.max(hunger - (sys_ini:r_float(section, "eat_satiety") * 100), 0)
+	end
+end
+
+-- test
+function test_hunger()
+	hunger = hunger + 5
+end
+---------------------------------------------------------------------------------
+-- получаем цвет индикатора
+function get_color_RG(value, min, max)
+	if value<min then return 0, 255 end
+	local a = value-min
+	local k = max/2
+	local red = a<k and math.min((a/k)*255, 255) or 255
+	local green = a>k and math.min(((max-math.min(a,max))/k)*255, 255) or 255
+	return GetARGB(200, math.floor(red), math.floor(green), 0)
+end
+
+local possible_types = {
+	['number']	= true,
+	['string']	= true,
+--	['table']	= true,
+	['boolean']	= true
+	}
+function save_variable(varName, val)
+	if varName ~= nil and db.actor ~= nil then
+		if val ~= nil then
+		--	local t = type(val)
+			if possible_types[type(val)] == nil then
+				abort("save_variable: ERROR! unpossible type of variable: name [%s] value [%s], type: %s", tostring(varName), utils.to_str(val), tostring(t))
+			end
+		--	if t == "table" and table.size(val)==0 then
+		--		del_variable(varName)
+		--		return
+		--	end
+			local ps = db.storage[db.actor:id()].pstor
+			if ps == nil then ps = {} end
+			ps[varName] = val
+		else
+			del_variable(varName)
+		end
+	end
+end
+
+function load_variable(varName, def)
+	if varName ~= nil and db.actor ~= nil then
+		local ps = db.storage[db.actor:id()].pstor
+		if ps and ps[varName] then return ps[varName] end
+	end
+	return def
+end
+
+function del_variable(varName)
+	if varName ~= nil and db.actor ~= nil then
+		local ps = db.storage[db.actor:id()].pstor
+		if ps then ps[varName] = nil end
+	end
+end

@@ -1,0 +1,80 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {!black_screen} sr_idle@1 %=teleport_actor(yan_start_pos:yan_start_look) +yan_attack =disable_level_changer(813)%
+
+[sr_idle@1]
+on_timer = 2000 | sr_idle@2 %=give_inited_task(storyline:quest_18:stalker)%
+
+[sr_idle@2]
+on_info = {+yan_death_1 +yan_death_2 +yan_death_3} sr_idle@3
+
+[sr_idle@3]
+on_info = {+yan_death_4 +yan_death_5 +yan_death_6} sr_idle@4
+
+[sr_idle@4]
+on_info = {+yan_death_7 +yan_death_8 +yan_death_9} sr_idle@5
+
+[sr_idle@5]
+on_info = {+yan_death_10 +yan_death_11 +yan_death_12} sr_idle@6
+
+[sr_idle@6]
+on_info = {+yan_death_13 +yan_death_14 +yan_death_15} sr_idle@7
+
+[sr_idle@7]
+on_info = {+yan_death_16 +yan_death_17 +yan_death_18} sr_idle@8
+
+[sr_idle@8]
+on_info = {+yan_death_19 +yan_death_20} sr_idle@9 %+quest_18_done =give_inited_task(storyline:quest_19:stalker)%
+
+[sr_idle@9]
+on_info = {+quest_19_done1} sr_idle@10 %=play_sound(news_79) =news_79%
+
+[sr_idle@10]
+on_info = {!is_playing_sound} sr_idle@11 %=play_sound(news_80) =news_80%
+
+[sr_idle@11]
+on_info = {!is_playing_sound} sr_idle@12 %=play_sound(news_81) =news_81%
+
+[sr_idle@12]
+on_info = {!is_playing_sound} sr_idle@13 %+quest_19_done =give_inited_task(storyline:quest_20:stalker)%
+
+[sr_idle@13]
+on_info = {+quest_20_done1} sr_idle@14 %=play_sound(news_82) =news_82%
+
+[sr_idle@14]
+on_info = {!is_playing_sound} sr_idle@15 %=play_sound(news_83) =news_83%
+
+[sr_idle@15]
+on_info = {!is_playing_sound} sr_idle@16 %=play_sound(news_84) =news_84%
+
+[sr_idle@16]
+on_info = {!is_playing_sound} sr_idle@17 %=play_sound(news_85) =news_85%
+
+[sr_idle@17]
+on_info = {!is_playing_sound} sr_idle@18 %=play_sound(news_86) =news_86%
+
+[sr_idle@18]
+on_info = {!is_playing_sound} sr_idle@19 %=play_sound(news_87) =news_87%
+
+[sr_idle@19]
+on_info = {!is_playing_sound} sr_idle@20 %=play_sound(news_88) =news_88%
+
+[sr_idle@20]
+on_info = {!is_playing_sound} sr_idle@21 %=play_sound(news_89) =news_89%
+
+[sr_idle@21]
+on_info = {!is_playing_sound} sr_idle@22 %=play_sound(news_90) =news_90%
+
+[sr_idle@22]
+on_info = {!is_playing_sound} sr_idle@23 %=play_sound(news_91) =news_91 +quest_20_done%
+
+[sr_idle@23]
+on_info = {!is_playing_sound} sr_idle@24 %=give_inited_task(storyline:quest_21:stalker) =give_inited_task(storyline:quest_22:stalker)%
+
+[sr_idle@24]
+on_info = {+quest_21_done +quest_22_done} sr_idle@25 %=give_inited_task(storyline:quest_23:stalker) =enable_level_changer(813)%
+
+[sr_idle@25]
+

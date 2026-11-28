@@ -1,0 +1,12 @@
+[logic]
+active = sr_idle@0
+
+[sr_idle@0]
+on_info = {+quest_20_done} sr_idle@1
+
+[sr_idle@1]
+on_info = {=actor_has_item(quest_item_22)} sr_idle@2 %+quest_22_done%
+
+[sr_idle@2]
+
+

@@ -1,0 +1,25 @@
+[logic]
+active = walker@1
+post_combat_time = 0,0
+on_death = death
+[no_smart]
+
+[death]
+on_info = %+red_death_3%
+
+[walker@1]
+path_walk = red_mon_3_pos
+meet = no_meet
+combat_ignore_cond = always
+on_info = {+quest_24_done1} walker@2
+
+[walker@2]
+path_walk = red_mon_3_pos
+meet = no_meet
+combat_ignore_cond = always
+on_timer = 2000 | walker@3
+
+[walker@3]
+path_walk = red_mon_3_pos
+meet = no_meet
+
